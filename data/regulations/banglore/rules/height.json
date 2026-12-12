@@ -1,0 +1,85 @@
+{
+  "topic": "building-height",
+  "jurisdiction": "Local Planning Area of Bengaluru and Greater Bengaluru (RMP-2015 zoning regulations)",
+  "summary": "RMP-2015 has no general height-to-road-width ratio. Height is limited by FAR + setbacks (Table 9 grows with height), the specific caps below, and airport limits.",
+  "rules": [
+    {
+      "id": "blr.height.definition",
+      "name": "Height of building: how it is measured",
+      "status": "active-as-amended",
+      "verification": "verified-text+verified-ocr",
+      "params": {
+        "from": "average level of ground around and contiguous to the building",
+        "to_flat_roof": "highest point of the building",
+        "to_pitched_roof": "intersection of outer wall with finished roof surface",
+        "gables_facing_road": "mid-point between eaves and ridge",
+        "excluded_rooftop_structures": "service structures above terrace (AC plant, solar panels, antennas, lift machine room, overhead tanks, staircase head room) up to 4.5 m; parapet up to 1.2 m; chimneys; architectural features",
+        "excluded_covered_internal_open_space": "non-permanent cover up to 2 m",
+        "airport_height": "overall height INCLUDING the exempted rooftop structures",
+        "ground_below_road": "measured from ground contiguous to the building when access is not directly from that road"
+      },
+      "sources": [
+        { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "Definition 24", "page": 4, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "Height of building: Means the vertical distance measured, in the case of flat roofs, from the average level of the ground around and contiguous to the building up to the highest point of the building" },
+        { "doc": "rmp2015-zr-amend-2019-06", "instrument": "No. UDD 255 MNJ 2018", "clause": "3(2) inserting 3.4-A", "page": 6, "notified": "2019-06-19", "effective": "2019-06-20", "quote": "For calculating the height limitation prescribed in the vicinity of Aerodromes, the overall height of the building including that of the above details shall be considered" },
+        { "doc": "rmp2015-zr-amend-2026-10", "instrument": "No. UDD 338 MNJ 2026(E)", "clause": "3(v) amending 3.4-A (i)(a)", "page": 3, "notified": "2026-10-17", "effective": "2026-10-17", "quote": "the words and figures “upto a maximum height of 3.5m” shall be substituted by words and figures “upto a maximum height of 4.5m”" }
+      ]
+    },
+    {
+      "id": "blr.height.stilt-exclusion",
+      "name": "Stilt floor excluded from height when total height <= 15 m",
+      "status": "active",
+      "verification": "verified-text",
+      "params": { "stilt_floor_max_height_m": 3.0, "stilt_use": "vehicle parking only", "exclusion_applies_if_total_height_max_m": 15.0 },
+      "interpretation": "'total height' in the proviso is read as including the stilt floor. Flagged in manual-review.json.",
+      "sources": [
+        { "doc": "rmp2015-zr-amend-2025-08", "instrument": "No. UDD 31 MNJ 2022(E)", "clause": "5(i) substituting 8.1 (a)(iii); 2 amending definition 40", "page": 3, "notified": "2025-08-01", "effective": "2025-08-01",
+          "quote": "When stilt parking is provided, the height of the stilt floor shall be upto 3m. measured from floor to floor. The height of the stilt floor shall not be considered for computing the total height of the building, Provided that the total height of the building does not exceed 15m irrespective of the plot size." }
+      ],
+      "supersedes": ["rmp2015-zr 8.1 (a)(iii) (2007): stilt height <= 2.4 m and counted in building height"]
+    },
+    {
+      "id": "blr.height.small-plot-cap",
+      "name": "Max height on plots up to 250 m2",
+      "status": "active",
+      "verification": "verified-text",
+      "params": { "plot_area_max_m2": 250, "max_height_m": 12.0, "excluding_stilt": true },
+      "sources": [
+        { "doc": "rmp2015-zr-amend-2026-01", "instrument": "No. UDD 235 MNJ 2025(E)", "clause": "2(d) Note 1 after Table 9", "page": 3, "notified": "2026-01-05", "effective": "2026-01-05", "quote": "For plots upto 250sq.m in area, the maximum permissible building height shall be12.0m excluding the stilt floor." }
+      ]
+    },
+    {
+      "id": "blr.height.narrow-road-cap-rmain",
+      "name": "Residential (Main): max height on roads narrower than 9 m",
+      "status": "active",
+      "verification": "verified-text",
+      "applies_to_zones": ["R-MAIN"],
+      "params": { "road_width_below_m": 9.0, "max_height_m": 15.0, "including_stilt": true, "irrespective_of_far": true },
+      "sources": [
+        { "doc": "rmp2015-zr-amend-2026-01", "instrument": "No. UDD 235 MNJ 2025(E)", "clause": "3(a) substituting 4.1.2 (ii)(b)", "page": 5, "notified": "2026-01-05", "effective": "2026-01-05", "quote": "if the road width is less than 9.0 m., then the maximum height is restricted to 15.0m (including stilt floor) irrespective of the FAR permissible" }
+      ],
+      "supersedes": ["rmp2015-zr 4.1.2 (ii)(b) (2007): 11.5 m or Stilt+GF+2", "rmp2015-zr-amend-2025-08 clause 4: 11.5 m -> 12 m"]
+    },
+    {
+      "id": "blr.height.airport",
+      "name": "Airport height limits",
+      "status": "active",
+      "verification": "verified-ocr (clause); limits not extracted",
+      "params": { "limit": "permissible top elevation from AAI Colour Coded Zoning Map / NOCAS for the site", "datum": "AMSL (EGM08) per AAI list; compare with site ground elevation + overall building height", "noc_required": "where applicable (3.12 (iv))" },
+      "interpretation": "Not computable from the stored data: the CCZM is a PDF map. The engine must take a user-entered permissible top elevation or report 'not checked'. Defence aerodromes (HAL, Yelahanka) may require separate NOCs: unverified.",
+      "sources": [
+        { "doc": "rmp2015-zr-amend-2019-06", "instrument": "No. UDD 255 MNJ 2018", "clause": "3(2) 3.4-A (ii)", "page": 7, "notified": "2019-06-19", "effective": "2019-06-20", "quote": "The height of buildings and other structures within the Bengaluru Metropoliton Area (Local Planning Area) shall be within the limits prescribed by the various Airport Authorities with different air funnel zones" },
+        { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "3.12 (iv)", "page": 24, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "NOC from Airport Authority of India shall be furnished where ever applicable." },
+        { "doc": "aai-cczm-bangalore", "instrument": "AAI/08B-CCZM/BANGALORE/2015(CARTO)", "clause": "map", "page": 1, "notified": "2015", "effective": null }
+      ]
+    },
+    {
+      "id": "blr.height.mlcp",
+      "name": "Independent multi-level car parks: no FAR or height limit (subject to fire and airport)",
+      "status": "active",
+      "verification": "verified-text",
+      "sources": [
+        { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "8.1 (b)(iii)", "page": 50, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "When Multi Level Car Parking (MLCP) is proposed on a plot as independent activity, there shall not be any limitation for FAR or height of building" }
+      ]
+    }
+  ]
+}

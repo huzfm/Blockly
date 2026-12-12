@@ -1,0 +1,72 @@
+{
+  "topic": "high-rise-and-fire",
+  "jurisdiction": "Bengaluru and Greater Bengaluru LPA; Karnataka Fire Force Act applies State-wide",
+  "rules": [
+    {
+      "id": "blr.highrise.definition",
+      "name": "High-rise building threshold",
+      "status": "active",
+      "verification": "verified-text",
+      "params": { "high_rise_min_height_m": 21.0, "measured_from": "average ground level contiguous to the building" },
+      "chain": [
+        { "value_m": 24.0, "doc": "rmp2015-zr", "clause": "Definition 25", "page": 5, "from": "2007-06-22", "to": "2026-10-16", "status": "superseded" },
+        { "value_m": 21.0, "doc": "rmp2015-zr-amend-2026-10", "clause": "2(c) substituting definition 25", "page": 2, "from": "2026-10-17", "status": "active" },
+        { "value_m": 24.0, "doc": "zr-highrise-24m-draft-2026-11", "clause": "2", "page": 2, "from": null, "status": "proposed (draft of 03.11.2026; all master plans in the State)" }
+      ],
+      "sources": [
+        { "doc": "rmp2015-zr-amend-2026-10", "instrument": "No. UDD 338 MNJ 2026(E)", "clause": "2(c)", "page": 2, "notified": "2026-10-17", "effective": "2026-10-17", "quote": "High rise building: Means a building of height 21.0 m and more, measured from the average ground level contiguous to the building." },
+        { "doc": "ka-fire-force-amend-act-2023", "instrument": "No. DPAL 12 SHASANA 2023", "clause": "s.13(3)-(4) and Explanation", "page": 2, "notified": "2023-07-27", "effective": "2023-07-27", "quote": "“A high rise building” means a building of 21 meters or above in height irrespective of its occupancy as defined in the National Building Code 2016." }
+      ]
+    },
+    {
+      "id": "blr.fire.noc-threshold",
+      "name": "Fire NOC threshold",
+      "status": "active",
+      "verification": "verified-text+verified-ocr",
+      "params": { "fire_noc_min_height_m": 21.0, "nbc_fire_life_safety_band_m": [15.0, 21.0] },
+      "chain": [
+        { "value_m": 24.0, "doc": "rmp2015-zr", "clause": "3.12 (ii)", "page": 24, "from": "2007-06-22", "status": "superseded" },
+        { "value_m": 15.0, "doc": "rmp2015-zr-amend-2019-06", "clause": "3(6) substituting 3.12 (ii)", "page": 7, "from": "2019-06-20", "status": "superseded" },
+        { "value_m": 21.0, "doc": "rmp2015-zr-amend-2026-10", "clause": "3(xi) amending 3.12 (ii)", "page": 4, "from": "2026-10-17", "status": "active" }
+      ],
+      "notes": "Buildings of 15.0 m up to 21.0 m (including stilt) must strictly follow NBC Fire and Life Safety provisions (Jan 2026 note 6), even below the NOC threshold.",
+      "sources": [
+        { "doc": "rmp2015-zr-amend-2026-10", "instrument": "No. UDD 338 MNJ 2026(E)", "clause": "3(xi)", "page": 4, "notified": "2026-10-17", "effective": "2026-10-17", "quote": "In Regulation 3.12 (ii) the figures “15.0m” shall be substituted with the figures “21.0m”" },
+        { "doc": "rmp2015-zr-amend-2026-01", "instrument": "No. UDD 235 MNJ 2025(E)", "clause": "2(d) Note 6", "page": 3, "notified": "2026-01-05", "effective": "2026-01-05", "quote": "For buildings with a height of 15.0 meters and above, up to a maximum height of 21.0 meters (including stilt), the provisions of the National Building Code pertaining to Fire and Life Safety shall be strictly adhered to." }
+      ]
+    },
+    {
+      "id": "blr.fire.driveway",
+      "name": "Fire tender access around buildings",
+      "status": "active-as-amended",
+      "verification": "verified-text",
+      "params": {
+        "open_space_all_sides_width_m": 6.0,
+        "fire_engine_load_t": 18,
+        "motorable_and_unobstructed": true,
+        "clear_driveway_m": [ { "height_min_m": 15.0, "width_m": 6.0 }, { "height_min_m": 30.0, "width_m": 8.0 } ]
+      },
+      "interpretation": "The 6 m / 8 m driveway widths are stated in the road-widening relaxation clause (Oct 2026) and match the basement road-side setbacks; used here as the driveway requirement. The 18 t load (RMP 9.1) conflicts with 45 t in the 2017 model bye-laws (not adopted). NBC 2016 Part 4 governs details (not stored: BIS copyright).",
+      "sources": [
+        { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "9.1", "page": 51, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "The approach to the building and open spaces on all sides up to 6mtrs width ... shall be capable of taking the weight of a fire engine weighing up to 18 tonnes." },
+        { "doc": "rmp2015-zr-amend-2026-10", "instrument": "No. UDD 338 MNJ 2026(E)", "clause": "3(xii) 3.16 (xvi)(d)", "page": 6, "notified": "2026-10-17", "effective": "2026-10-17", "quote": "a clear drive way of minimum 6m and 8m for the movement fire engine for buildings with height of 15 m and 30 m respectively" }
+      ]
+    },
+    {
+      "id": "blr.earthquake.design",
+      "name": "Earthquake-resistant design threshold",
+      "status": "active",
+      "verification": "verified-text",
+      "params": { "applies_if": "G+4 or more, or height >= 15 m", "standard": "NBC and IS 1893" },
+      "sources": [ { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "9.3", "page": 52, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "Buildings with ground plus four floors and above or buildings with a height of 15 mtrs. and above shall be designed and constructed adopting the norms prescribed in the National Building Code" } ]
+    },
+    {
+      "id": "blr.lift.required",
+      "name": "Lift required",
+      "status": "active",
+      "verification": "verified-text",
+      "params": { "required_if_floors_above": "G+3" },
+      "sources": [ { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "3.16 (vii)", "page": 25, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "Elevator (Lift) has to be provided for buildings with more than G+3 floors." } ]
+    }
+  ]
+}

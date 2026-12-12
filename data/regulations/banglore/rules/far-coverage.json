@@ -1,0 +1,679 @@
+{
+  "topic": "far-and-ground-coverage",
+  "jurisdiction": "Local Planning Area of Bengaluru and Greater Bengaluru (RMP-2015 zoning regulations)",
+  "units": {
+    "area": "m2",
+    "length": "m",
+    "coverage": "percent of plot area",
+    "far": "ratio"
+  },
+  "band_convention": "Bands are written as in the regulations: 'Above A up to B' = (A, B] (lower exclusive, upper inclusive). 'Up to B' = [0, B]. null = unbounded.",
+  "rules": [
+    {
+      "id": "blr.road-width.measurement",
+      "name": "How road width is measured for FAR",
+      "status": "active",
+      "verification": "verified-text",
+      "params": {
+        "measured_between": "road boundaries, including footpath and drains",
+        "measured_at": "right angles, at the centre of the plot",
+        "service_roads": "aggregate width of service roads and main road"
+      },
+      "sources": [
+        {
+          "doc": "rmp2015-zr",
+          "instrument": "G.O. No. UDD 540 BEM AA SE 2004",
+          "clause": "3.2 (i)-(ii)",
+          "page": 21,
+          "notified": "2007-06-22",
+          "effective": "2007-06-22",
+          "quote": "While determining the width of the road the distance between the boundaries of a road including foot path, drains measured at right angles at the center of the plot."
+        }
+      ]
+    },
+    {
+      "id": "blr.far.lower-of-plot-and-road",
+      "name": "FAR is limited by both plot size and abutting road width",
+      "status": "active",
+      "verification": "verified-text",
+      "params": {
+        "effective_far": "min(far_by_plot_size_row, far_by_road_width_row)"
+      },
+      "interpretation": "Clause 3.4(iii): if the site does not face the road width noted against its row, the FAR of the row for the actual road width applies. Clause 3.4(iv): a wider road does not raise FAR above the plot-size row. Together these give the minimum of the two rows. Applies to tables that carry both a plot-size and a road-width column (Table 10).",
+      "sources": [
+        {
+          "doc": "rmp2015-zr",
+          "instrument": "G.O. No. UDD 540 BEM AA SE 2004",
+          "clause": "3.4 (iii), (iv)",
+          "page": 21,
+          "notified": "2007-06-22",
+          "effective": "2007-06-22",
+          "quote": "When the site does not face the road of required width noted against each, then the FAR applicable to the corresponding width of the roads shall apply. ... Where a plot faces a wider road than the one prescribed against it, the FAR shall be restricted only to the limit prescribed for the area of the plot."
+        }
+      ]
+    },
+    {
+      "id": "blr.far.public-road-only",
+      "name": "FAR and height follow the public road width; private access limits",
+      "status": "active",
+      "verification": "verified-text",
+      "params": {
+        "max_private_access_length_m": 30.0,
+        "min_private_access_width_m": 3.5,
+        "if_access_width_below_3_5_m_max_floor_area_m2": {
+          "residential": 150,
+          "commercial": 50
+        },
+        "far_and_height_reckoned_from": "width of the public road or street"
+      },
+      "sources": [
+        {
+          "doc": "rmp2015-zr",
+          "instrument": "G.O. No. UDD 540 BEM AA SE 2004",
+          "clause": "3.8 (i)-(iii)",
+          "page": 23,
+          "notified": "2007-06-22",
+          "effective": "2007-06-22",
+          "quote": "The means of exclusive access ... shall not be more than 30.0 m in length from the existing public road and the minimum width of such access shall be 3.5 m. If the width of access road is less than 3.5 mtrs, then max floor area permitted in such cases shall not exceed 150 sq mtrs and 50 sq mtrs in residential and commercial zones respectively ... FAR and height of the building shall be regulated according to the width of public street or road only."
+        }
+      ]
+    },
+    {
+      "id": "blr.far.exclusions",
+      "name": "Floor areas excluded from FAR",
+      "status": "active-as-amended",
+      "verification": "verified-ocr+verified-text",
+      "params": {
+        "excluded": [
+          "service areas: electrical substation/panel room, generator, pump room, AC plant room, solid waste management, fire control room, security/CCTV room",
+          "refuge areas in high-rise buildings as per fire norms",
+          "separate public toilet block in non-residential complex",
+          "building management / society room up to 40 m2",
+          "staircase / staircase room",
+          "architectural features not usable for living",
+          "chimneys",
+          "parking areas including driveways and ramps",
+          "swimming pools and attached toilets for common use",
+          "overhead tanks",
+          "escalators",
+          "lift wells and lift machine room",
+          "watchman's cubicle up to 4 m2",
+          "sewage treatment plant and pump rooms"
+        ],
+        "ducts_shafts_rule": "In plots up to 500 m2, ventilation ducts, garbage shafts, service shafts, voids, ducts, cut-outs and open-to-sky areas in excess of 5% of built-up area count towards FAR.",
+        "stilt_parking": "excluded (8.1(a)(i))",
+        "basement_parking": "excluded (any place used for parking, 8.1(a)(iv))"
+      },
+      "interpretation": "The 2019 list replaced clause 3.4 entirely. The 2026 amendment substituted item (viii) and omitted item (ix) 'Ducts'. For plots above 500 m2 the regulation is silent on ducts/shafts after the 2026 change; treated as excluded is NOT assumed: flagged for review.",
+      "sources": [
+        {
+          "doc": "rmp2015-zr-amend-2019-06",
+          "instrument": "No. UDD 255 MNJ 2018",
+          "clause": "3.4 (substituted)",
+          "page": 6,
+          "notified": "2019-06-19",
+          "effective": "2019-06-20",
+          "quote": "The following constructions shall be excluded from FAR computation, namely: (i) Area reserved for service ... (x) Parking areas including driveways and ramps; ..."
+        },
+        {
+          "doc": "rmp2015-zr-amend-2026-10",
+          "instrument": "No. UDD 338 MNJ 2026(E)",
+          "clause": "3(iv)(a)-(b) amending 3.4 (viii), (ix)",
+          "page": 3,
+          "notified": "2026-10-17",
+          "effective": "2026-10-17",
+          "quote": "In plot area up to 500 sq.m, area of ventilation ducts, garbage shafts, service shafts, voids, ducts, cut-outs, open to sky area in excess of 5% of the built-up area of building shall be considered for FAR computation. (b) Sl.No (ix) Ducts shall be omitted"
+        },
+        {
+          "doc": "rmp2015-zr",
+          "instrument": "G.O. No. UDD 540 BEM AA SE 2004",
+          "clause": "8.1 (a)(i), (iv)",
+          "page": 50,
+          "notified": "2007-06-22",
+          "effective": "2007-06-22",
+          "quote": "Parking provided on the ground floor with the building on stilts, parking area shall be exempt from the calculation of FAR. ... Any place used for parking is not included in the calculation of FAR."
+        }
+      ],
+      "supersedes": [
+        "rmp2015-zr 3.4 (i)-(ii) (2007 text)"
+      ]
+    },
+    {
+      "id": "blr.coverage.definition",
+      "name": "Ground coverage definition",
+      "status": "active",
+      "verification": "verified-text",
+      "params": {
+        "measured": "total area covered by building immediately above plinth level",
+        "excluded": [
+          "swimming pool",
+          "sump tank",
+          "pump house",
+          "electric substation",
+          "other utilities"
+        ],
+        "plot_area_excludes": [
+          "areas reserved for road",
+          "park",
+          "civic amenity"
+        ]
+      },
+      "sources": [
+        {
+          "doc": "rmp2015-zr-amend-2026-10",
+          "instrument": "No. UDD 338 MNJ 2026(E)",
+          "clause": "3(vi) substituting 3.5",
+          "page": 3,
+          "notified": "2026-10-17",
+          "effective": "2026-10-17",
+          "quote": "The total area covered by building immediately above the plinth level excluding swimming pool, sump tank, pump house, electric substation and other utilities. However, areas reserved for road, park and civic amenity areas shall not be included in the coverage calculation."
+        }
+      ],
+      "supersedes": [
+        "rmp2015-zr 3.5 (2007 text, p.22)"
+      ]
+    },
+    {
+      "id": "blr.coverage.not-applied-up-to-4000",
+      "name": "Zone coverage limits not applied to plots up to 4000 m2",
+      "status": "active",
+      "verification": "verified-text",
+      "params": {
+        "plot_area_max_m2": 4000,
+        "effect": "ground-coverage percentages in Chapter 4 tables are not considered; the envelope is limited by setbacks, FAR and height"
+      },
+      "interpretation": "Note 4 inserted after Table 9. Read literally, coverage caps of Tables 10-16 apply only to plots above 4000 m2. Flagged for manual confirmation because it is placed among setback notes.",
+      "sources": [
+        {
+          "doc": "rmp2015-zr-amend-2026-01",
+          "instrument": "No. UDD 235 MNJ 2025(E)",
+          "clause": "2(d) Note 4 after Table 9",
+          "page": 3,
+          "notified": "2026-01-05",
+          "effective": "2026-01-05",
+          "quote": "For the plot area upto 4000 sq.m coverage mentioned in chapter 4: Regulations for main land use zones shall not be considered."
+        }
+      ]
+    },
+    {
+      "id": "blr.far.ring-redevelopment-bonus",
+      "name": "Additional FAR for amalgamated/reconstituted plots in Rings I and II",
+      "status": "active-unconfirmed",
+      "verification": "verified-text",
+      "params": {
+        "applies_to": "plots in planning districts of the 100 and 200 series amalgamated or reconstituted after approval of RMP 2015",
+        "ring_I": [
+          {
+            "plot_m2": [
+              0,
+              360
+            ],
+            "additional_far": 0
+          },
+          {
+            "plot_m2": [
+              360,
+              4000
+            ],
+            "additional_far": 0.25
+          },
+          {
+            "plot_m2": [
+              4000,
+              null
+            ],
+            "additional_far": 0.5
+          }
+        ],
+        "ring_II": [
+          {
+            "plot_m2": [
+              0,
+              360
+            ],
+            "additional_far": 0
+          },
+          {
+            "plot_m2": [
+              360,
+              null
+            ],
+            "additional_far": 0.25
+          }
+        ],
+        "ring_III": "no additional FAR"
+      },
+      "interpretation": "No withdrawal found. Ring I = inside the Core Ring Road; Ring II = between Core Ring Road and Outer Ring Road; Ring III = beyond ORR within LPA (clause 1.2). Ring boundaries are not available as GIS.",
+      "sources": [
+        {
+          "doc": "rmp2015-zr",
+          "instrument": "G.O. No. UDD 540 BEM AA SE 2004",
+          "clause": "3.4 (v)",
+          "page": 22,
+          "notified": "2007-06-22",
+          "effective": "2007-06-22",
+          "quote": "additional floor area ratio(FAR) as an incentive is proposed for properties located within I & II rings(lands falling under 100 & 200 series planning district plans) which are amalgamated or reconstituted only after the date of approval of Revised Master Plan 2015"
+        },
+        {
+          "doc": "rmp2015-zr",
+          "instrument": "G.O. No. UDD 540 BEM AA SE 2004",
+          "clause": "1.2 A",
+          "page": 10,
+          "notified": "2007-06-22",
+          "effective": "2007-06-22",
+          "quote": "Areas coming within the Core Ring Road : Ring I; Areas coming between the Core Ring road and the Outer Ring Road: Ring II; Areas coming beyond the Outer Ring Road and within the LPA: Ring III"
+        }
+      ]
+    },
+    {
+      "id": "blr.far.road-widening-relinquishment",
+      "name": "Twice the FAR for land relinquished for road widening",
+      "status": "active",
+      "verification": "verified-text",
+      "params": {
+        "far_multiplier_on_relinquished_area": 2.0,
+        "condition": "area required for widening existing roads or RMP-2015 proposed roads relinquished to the Authority/Local Authority"
+      },
+      "sources": [
+        {
+          "doc": "rmp2015-zr-amend-2026-10",
+          "instrument": "No. UDD 338 MNJ 2026(E)",
+          "clause": "3(xii) inserting 3.16(xvi)",
+          "page": 5,
+          "notified": "2026-10-17",
+          "effective": "2026-10-17",
+          "quote": "the Authority/ Local Authority may grant two times the permissible FAR applicable for the areas reserved for such roads subject to condition that, the applicant shall relinquish said area"
+        }
+      ],
+      "related": [
+        "blr.setback.road-widening-relaxation"
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "code": "R-MAIN",
+      "name": "Residential (Main)",
+      "rmp_section": "4.1",
+      "status": "active",
+      "verification": "verified-visual (rendered page) + text",
+      "table": "Table 10",
+      "lookup": "row by plot size AND row by road width; FAR = lower of the two (blr.far.lower-of-plot-and-road). Coverage taken from the plot-size row (assumed).",
+      "rows": [
+        {
+          "plot_m2": [
+            0,
+            360
+          ],
+          "road_m": [
+            0,
+            12
+          ],
+          "coverage_max_pct": 75,
+          "far": 1.75
+        },
+        {
+          "plot_m2": [
+            360,
+            1000
+          ],
+          "road_m": [
+            12,
+            18
+          ],
+          "coverage_max_pct": 65,
+          "far": 2.25
+        },
+        {
+          "plot_m2": [
+            1000,
+            2000
+          ],
+          "road_m": [
+            18,
+            24
+          ],
+          "coverage_max_pct": 60,
+          "far": 2.5
+        },
+        {
+          "plot_m2": [
+            2000,
+            4000
+          ],
+          "road_m": [
+            24,
+            30
+          ],
+          "coverage_max_pct": 55,
+          "far": 3.0
+        },
+        {
+          "plot_m2": [
+            4000,
+            20000
+          ],
+          "road_m": [
+            30,
+            null
+          ],
+          "coverage_max_pct": 50,
+          "far": 3.25
+        }
+      ],
+      "not_covered": "plots above 20000 m2 (development plans, Chapter 7: not extracted)",
+      "sources": [
+        {
+          "doc": "rmp2015-zr",
+          "instrument": "G.O. No. UDD 540 BEM AA SE 2004",
+          "clause": "4.1.2, Table 10",
+          "page": 28,
+          "notified": "2007-06-22",
+          "effective": "2007-06-22",
+          "quote": "Table 10: FAR and Ground Coverage in Residential (Main)"
+        }
+      ]
+    },
+    {
+      "code": "R-MIX",
+      "name": "Residential (Mixed)",
+      "rmp_section": "4.2",
+      "status": "active",
+      "verification": "verified-text",
+      "table": "Table 12",
+      "lookup": "row by road width only; plots up to 20000 m2",
+      "rows": [
+        {
+          "road_m": [
+            0,
+            12
+          ],
+          "coverage_max_pct": 70,
+          "far": 1.75
+        },
+        {
+          "road_m": [
+            12,
+            18
+          ],
+          "coverage_max_pct": 65,
+          "far": 2.25
+        },
+        {
+          "road_m": [
+            18,
+            24
+          ],
+          "coverage_max_pct": 60,
+          "far": 2.5
+        },
+        {
+          "road_m": [
+            24,
+            30
+          ],
+          "coverage_max_pct": 55,
+          "far": 3.0
+        },
+        {
+          "road_m": [
+            30,
+            null
+          ],
+          "coverage_max_pct": 50,
+          "far": 3.25
+        }
+      ],
+      "plot_area_max_m2": 20000,
+      "sources": [
+        {
+          "doc": "rmp2015-zr",
+          "instrument": "G.O. No. UDD 540 BEM AA SE 2004",
+          "clause": "4.2.2, Table 12",
+          "page": 29,
+          "notified": "2007-06-22",
+          "effective": "2007-06-22",
+          "quote": "Table.12: FAR and Ground Coverage in Residential (Mixed) zone up to 20000 sq m"
+        }
+      ]
+    },
+    {
+      "code": "C-CENTRAL",
+      "name": "Commercial (Central)",
+      "rmp_section": "4.3",
+      "status": "active",
+      "verification": "verified-text",
+      "table": "Table 13",
+      "rows": [
+        {
+          "coverage_max_pct": 75,
+          "far": 2.5
+        }
+      ],
+      "setback_exceptions": "No setbacks except front for plots up to 150 m2; for plots 150-500 m2 no rear and side setbacks; otherwise Table 8/9.",
+      "sources": [
+        {
+          "doc": "rmp2015-zr",
+          "instrument": "G.O. No. UDD 540 BEM AA SE 2004",
+          "clause": "4.3.2, Table 13 and note (i)",
+          "page": 31,
+          "notified": "2007-06-22",
+          "effective": "2007-06-22",
+          "quote": "Setbacks need not be insisted except on the front side up to a size of 150 sq.m, and for plots ranging between 150sqm to 500sqm, no setbacks on rear and side shall be insisted."
+        }
+      ]
+    },
+    {
+      "code": "C-BUSINESS",
+      "name": "Commercial (Business)",
+      "rmp_section": "4.4",
+      "status": "active",
+      "verification": "verified-text",
+      "table": "Table 14",
+      "lookup": "row by road width; plots up to 12000 m2",
+      "rows": [
+        {
+          "road_m": [
+            0,
+            9
+          ],
+          "road_note": "'Less than 9' in the table",
+          "coverage_max_pct": 55,
+          "far": 1.5,
+          "road_max_exclusive": true
+        },
+        {
+          "road_m": [
+            9,
+            12
+          ],
+          "coverage_max_pct": 50,
+          "far": 1.75
+        },
+        {
+          "road_m": [
+            12,
+            18
+          ],
+          "coverage_max_pct": 50,
+          "far": 2.25
+        },
+        {
+          "road_m": [
+            18,
+            24
+          ],
+          "coverage_max_pct": 45,
+          "far": 2.5
+        },
+        {
+          "road_m": [
+            24,
+            30
+          ],
+          "coverage_max_pct": 40,
+          "far": 3.0
+        },
+        {
+          "road_m": [
+            30,
+            null
+          ],
+          "coverage_max_pct": 40,
+          "far": 3.25
+        }
+      ],
+      "plot_area_max_m2": 12000,
+      "gap": "A road of exactly 9.0 m falls in neither 'Less than 9' nor 'Above 9' (see manual-review.json).",
+      "sources": [
+        {
+          "doc": "rmp2015-zr",
+          "instrument": "G.O. No. UDD 540 BEM AA SE 2004",
+          "clause": "4.4.2, Table 14",
+          "page": 32,
+          "notified": "2007-06-22",
+          "effective": "2007-06-22",
+          "quote": "Table 14: FAR and Ground Coverage in Commercial (Business) up to 12000 sq.m"
+        }
+      ]
+    },
+    {
+      "code": "MUTATION-CORRIDOR",
+      "name": "Mutation Corridors (Commercial)",
+      "rmp_section": "4.5",
+      "status": "active-as-amended",
+      "verification": "verified-visual (rendered page) + text",
+      "table": "Table 15",
+      "eligibility": {
+        "min_frontage_m": 12,
+        "depth": "one property depth (two if amalgamated, with access only from the corridor road)"
+      },
+      "rows": [
+        {
+          "road_m": [
+            0,
+            30
+          ],
+          "coverage_max_pct": 55,
+          "far": 2.75
+        },
+        {
+          "road_m": [
+            30,
+            null
+          ],
+          "coverage_max_pct": 50,
+          "far": 3.25
+        }
+      ],
+      "plot_area_max_m2": 10000,
+      "sources": [
+        {
+          "doc": "rmp2015-zr",
+          "instrument": "G.O. No. UDD 540 BEM AA SE 2004",
+          "clause": "4.5.2, Table 15",
+          "page": 33,
+          "notified": "2007-06-22",
+          "effective": "2007-06-22",
+          "quote": "Plots facing the corridors shall have a minimum frontage of 12m."
+        },
+        {
+          "doc": "rmp2015-zr-amend-2026-01",
+          "instrument": "No. UDD 235 MNJ 2025(E)",
+          "clause": "3(c)",
+          "page": 6,
+          "notified": "2026-01-05",
+          "effective": "2026-01-05",
+          "quote": "In regulation 4.5 MUTATION CORRIDORS, in table 15, plot size for sl.no.1 & 2, “12000 sq.m” shall be substituted as “10000 sq.m”."
+        }
+      ]
+    },
+    {
+      "code": "I-GEN",
+      "name": "Industrial (General)",
+      "rmp_section": "4.7",
+      "status": "active",
+      "verification": "verified-text",
+      "table": "Table 16 (substituted 2026)",
+      "rows": [
+        {
+          "plot_m2": [
+            0,
+            500
+          ],
+          "coverage_max_pct": 75,
+          "far": 1.5,
+          "setback_front": "12% of depth",
+          "setback_rear_sides": "8% of depth/width"
+        },
+        {
+          "plot_m2": [
+            500,
+            1000
+          ],
+          "coverage_max_pct": 60,
+          "far": 1.25,
+          "setback_front_m": 4.5,
+          "setback_rear_sides_m": 4.5
+        },
+        {
+          "plot_m2": [
+            1000,
+            3000
+          ],
+          "coverage_max_pct": 50,
+          "far": 1.0,
+          "setback_front_m": 6.0,
+          "setback_rear_sides_m": 6.0
+        },
+        {
+          "plot_m2": [
+            3000,
+            null
+          ],
+          "coverage_max_pct": 45,
+          "far": 1.0,
+          "setback_front_m": 10.0,
+          "setback_rear_sides_m": 8.0
+        }
+      ],
+      "sources": [
+        {
+          "doc": "rmp2015-zr-amend-2026-01",
+          "instrument": "No. UDD 235 MNJ 2025(E)",
+          "clause": "3(d) substituting Table 16",
+          "page": 6,
+          "notified": "2026-01-05",
+          "effective": "2026-01-05",
+          "quote": "In regulation 4.7 INDUSTRIAL I (GENERAL), table 16 shall be substituted"
+        }
+      ]
+    }
+  ],
+  "zones_not_extracted": [
+    {
+      "code": "I-HITECH",
+      "table": "Table 17",
+      "reason": "not extracted; outside first-release scope"
+    },
+    {
+      "code": "PSP",
+      "table": "Table 18",
+      "reason": "not extracted"
+    },
+    {
+      "code": "T-TRANS",
+      "table": "Table 19 (substituted 2009, UDD 93 MNJ 2008)",
+      "reason": "2009 copy is a scan; OCR table layout not reliable"
+    },
+    {
+      "code": "DEV-PLANS",
+      "table": "Tables 20-22 (residential/non-residential development plans, integrated townships)",
+      "reason": "not extracted"
+    },
+    {
+      "code": "PARK / UNCLASSIFIED / AGRICULTURE / LAKE",
+      "reason": "no building envelope modelled"
+    }
+  ]
+}

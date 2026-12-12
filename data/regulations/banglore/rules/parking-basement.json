@@ -1,0 +1,130 @@
+{
+  "topic": "parking, stilt, basement, ramps",
+  "jurisdiction": "Bengaluru and Greater Bengaluru LPA (RMP-2015 zoning regulations)",
+  "rules": [
+    {
+      "id": "blr.parking.table23",
+      "name": "Table 23: one car space (2.5 m x 5.5 m) per ...",
+      "status": "active-as-amended",
+      "verification": "verified-visual (rendered page 49) + verified-ocr (2019 rows 7-8)",
+      "params": {
+        "car_space_m": [2.5, 5.5],
+        "part_area_rule": "an additional space is required for a part area when it exceeds 50% of the prescribed unit",
+        "rows": [
+          { "sl": 1, "use": "Theatres and auditoriums (except educational institutions)", "per": "25 seats", "minimum_spaces": 20 },
+          { "sl": 2, "use": "Retail business (shops, shopping complexes, malls)", "per_floor_area_m2": 50 },
+          { "sl": 3, "use": "Multiplex integrated with shopping", "per_floor_area_m2": 40, "plus": "parking under the Cinematograph Act" },
+          { "sl": 4, "use": "Wholesale and warehouse", "per_floor_area_m2": 150, "plus": "1 lorry space 3.5 x 7.5 m, plus 1 per additional 500 m2 or part" },
+          { "sl": 5, "use": "Restaurants and food/drink establishments", "per_floor_area_m2": 75 },
+          { "sl": 6, "use": "Lodging, hotels, tourist homes", "per_floor_area_m2": 80 },
+          { "sl": 7, "use": "Star hotels", "per": "2 rooms", "plus": "1 per 75 m2 of remaining built-up area (FAR area) for visitors", "amended_by": "rmp2015-zr-amend-2019-06" },
+          { "sl": 8, "use": "Office buildings (Govt/Semi-Govt, IT, BT, Pvt)", "per_floor_area_m2": 50, "within_1km_either_side_of_metro_corridor_per_floor_area_m2": 75, "amended_by": "rmp2015-zr-amend-2019-06" },
+          { "sl": 9, "use": "Hostels", "per": "5 rooms (professional college hostels); 10 rooms (others)" },
+          { "sl": 10, "use": "Industrial", "per_floor_area_m2": 100, "plus": "1 lorry space 3.5 x 7.5 m per 1000 m2 or part" },
+          { "sl": 11, "use": "Nursing homes", "per_floor_area_m2": 50 },
+          { "sl": 12, "use": "Hospitals", "per_floor_area_m2": 100 },
+          { "sl": 13, "use": "Multi-dwelling units", "text": "A. Dwelling unit measuring more than 50 sq.m up to 150 sq.m of floor area. Additional 1 car park for part thereof, when it is more than 50% of the prescribed limit. B. Additional car parking for each two Dwelling units, if the DU is less than 50 sq.mt. C. 10 % of additional parking shall be kept for visitors car parking.", "machine_rule": null, "review": "MR-PARK-13" },
+          { "sl": 15, "use": "Kalyana mantaps, convention centres", "per_floor_area_m2": 50 },
+          { "sl": 16, "use": "Recreational clubs", "per_floor_area_m2": 50 },
+          { "sl": 17, "use": "Educational buildings", "per_floor_area_m2": 150 },
+          { "sl": 18, "use": "Other public and semi-public buildings", "per_floor_area_m2": 100 }
+        ],
+        "numbering_note": "Serial 14 does not exist in the printed table."
+      },
+      "sources": [
+        { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "8.0 Table 23", "page": 49, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "One car parking of 2.5m x 5.5m each shall be provided for every" },
+        { "doc": "rmp2015-zr-amend-2019-06", "instrument": "No. UDD 255 MNJ 2018", "clause": "6 substituting Table 23 sl. 7-8", "page": 8, "notified": "2019-06-19", "effective": "2019-06-20", "quote": "75sqm along 1 KM on either side of the metro corridors. 50sqm of floor area, in the areas other than metro corridors." }
+      ]
+    },
+    {
+      "id": "blr.parking.location",
+      "name": "Where parking may go",
+      "status": "active",
+      "verification": "verified-text",
+      "params": {
+        "stilt_sides_open": true,
+        "ramps_and_lifts_within_plinth": true,
+        "parking_in_setback": "not allowed; if provided, keep 3.0 m clear from building (G+3) or 6.0 m (G+4 and above)",
+        "driveway_min_m": { "mechanical_parking": 5.0, "normal_parking": 3.0 },
+        "parking_pits": "in stilt/ground floor, pits up to 3.0 m deep, each 3 x 5.5 m, for mechanical parking"
+      },
+      "sources": [
+        { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "8.1 (a)(ii), (b)(i)-(ii)", "page": 50, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "Car Parking shall not be provided in the setback areas. If provided, a minimum of 3.0 m shall be left free from the building in case of G+3 buildings and a minimum of 6.0 m in case of buildings which are G+4 or more." },
+        { "doc": "rmp2015-zr-amend-2026-01", "instrument": "No. UDD 235 MNJ 2025(E)", "clause": "2(f) 3.9 (x)(g), (l)", "page": 4, "notified": "2026-01-05", "effective": "2026-01-05", "quote": "Wherever mechanical parking is provided the driveway shall be a minimum of 5.0 m. and for normal parking the driveway shall be minimum of 3.0m." }
+      ]
+    },
+    {
+      "id": "blr.stilt",
+      "name": "Stilt floor",
+      "see": "height.json blr.height.stilt-exclusion (max 3.0 m floor-to-floor, parking only, excluded from FAR)"
+    },
+    {
+      "id": "blr.basement.envelope",
+      "name": "Basement limits",
+      "status": "active-as-amended",
+      "verification": "verified-text",
+      "params": {
+        "max_projection_above_avg_ground_m": 1.2,
+        "max_floor_to_ceiling_m": 4.5,
+        "max_levels": 5,
+        "no_basement_parking_if_plot_below_m2": 200,
+        "setback_plot_up_to_4000": "min(building setback per Table 8/9, 2.0 m)",
+        "setback_road_side": [
+          { "building_height_m": [0, 15], "rule": "building setback", "bounds": "height < 15" },
+          { "building_height_m": [15, 30], "min_m": 6.0, "bounds": "15 <= height < 30" },
+          { "building_height_m": [30, null], "min_m": 8.0, "bounds": "height >= 30" }
+        ],
+        "road_side_for_multi_road_plots": "side abutting the wider road",
+        "flood_prone_or_low_lying": "basement not permitted (areas notified by the competent authority)",
+        "plot_above_4000_setback": "not stated after the 2026 substitution; original 3.9(iii) wording replaced - see MR-BASE-4000"
+      },
+      "sources": [
+        { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "3.9 (i), (ii), (iv)", "page": 23, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "height not exceeding a projection of 1.2 m above the average ground level and overall height of the basement under any circumstances should not exceed 4.5 m ... If a site is measuring less than 200sqm, then car parking shall not be permitted in the basement floor. ... Basement floors up to a maximum of 5 (five) levels may be permitted for car parking." },
+        { "doc": "rmp2015-zr-amend-2026-01", "instrument": "No. UDD 235 MNJ 2025(E)", "clause": "2(e) substituting 3.9 (iii); 2(f)", "page": 3, "notified": "2026-01-05", "effective": "2026-01-05", "quote": "The minimum setback for the basement in plots of area up to 4000 sq.m shall be either the minimum setback required for the building as per Table 8/Table 9 or 2.0m whichever is less. ... Basements shall not be permitted in the flood prone areas/low lying areas as notified by the competent authority." },
+        { "doc": "rmp2015-zr-amend-2026-10", "instrument": "No. UDD 338 MNJ 2026(E)", "clause": "3(vii) proviso to 3.9 (iii)", "page": 3, "notified": "2026-10-17", "effective": "2026-10-17", "quote": "b. in case of building of height 15.00 m and more and less than 30.00 m it shall be minimum 6.00 m; c. in case of building of height 30.00 m and more it shall be 8.00 m." }
+      ]
+    },
+    {
+      "id": "blr.basement.mechanical",
+      "name": "Mechanical / car-lift parking without ramps",
+      "status": "active",
+      "verification": "verified-text",
+      "params": {
+        "ramp_free_allowed_plot_max_m2": 6000,
+        "above_6000": "at least one 6.0 m ramp in addition to car lift",
+        "car_lifts": "min 2 lifts if parking count >100 and <200; plus 1 per additional 100 (or part) beyond 200",
+        "platform_min_m": [3.0, 5.5]
+      },
+      "sources": [
+        { "doc": "rmp2015-zr-amend-2026-10", "instrument": "No. UDD 338 MNJ 2026(E)", "clause": "3(viii) substituting 3.9 (x)", "page": 4, "notified": "2026-10-17", "effective": "2026-10-17", "quote": "minimum two number of car lifts in case number of parking is more than 100 & less than 200 and one care lift for every additional 100 parking beyond 200 parking or part thereof shall be provided." }
+      ],
+      "supersedes": ["rmp2015-zr-amend-2026-01 3.9 (x) first paragraph"]
+    },
+    {
+      "id": "blr.ramps",
+      "name": "Ramps",
+      "status": "active-as-amended",
+      "verification": "verified-text",
+      "params": {
+        "min_width_m": 3.5,
+        "slope": "not steeper than 1:10 (1:8 in special cases)",
+        "gap_from_common_property_line_m": "min(2.0, setback)",
+        "plot_up_to_1000_m2": "ramp may extend to the common property line",
+        "slope_starts_from_property_edge_m": 1.5,
+        "count_by_parking": [
+          { "spaces_max": 50, "options": [ { "width_m": 3.5, "count": 1 } ] },
+          { "spaces_max": 350, "options": [ { "width_m": 3.5, "count": 2 }, { "width_m": 6.0, "count": 1 } ] },
+          { "spaces_max": 700, "options": [ { "width_m": 3.5, "count": 4 }, { "width_m": 6.0, "count": 2 } ] },
+          { "spaces_max": null, "options": [ { "width_m": 3.5, "count": 6 }, { "width_m": 6.0, "count": 3 } ] }
+        ],
+        "count_exception": "not required where a car lift is installed under 3.9 (x)"
+      },
+      "sources": [
+        { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "3.10 (i)", "page": 24, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "Provision for ramp shall have a minimum width of 3.5 m and a slope of not less than 1 in 10 and 1 in 8 in special cases." },
+        { "doc": "rmp2015-zr-amend-2026-01", "instrument": "No. UDD 235 MNJ 2025(E)", "clause": "2(g)", "page": 5, "notified": "2026-01-05", "effective": "2026-01-05", "quote": "“2.0 m or setback whichever is less” ... in case of plot area upto 1000 sq.m the ramp may be allowed upto the common property line." },
+        { "doc": "rmp2015-zr-amend-2026-10", "instrument": "No. UDD 338 MNJ 2026(E)", "clause": "3(ix) substituting 3.10 (iv)", "page": 4, "notified": "2026-10-17", "effective": "2026-10-17", "quote": "1 Up to 50 3.5 m 01; 2 Up to 350 3.5 m or 6 m 02 or 01; 3 Up to 700 ... 04 or 02; 4 Above 700 ... 06 or 03" }
+      ],
+      "supersedes": ["rmp2015-zr-amend-2026-01 ramp count table (25/200/400/800/>800 spaces)"]
+    }
+  ]
+}

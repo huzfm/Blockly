@@ -1,0 +1,83 @@
+{
+  "title": "Unresolved or notable regulatory conflicts",
+  "as_of": "2026-12-12",
+  "conflicts": [
+    {
+      "id": "CF-HIGHRISE",
+      "topic": "High-rise threshold",
+      "positions": [
+        { "value": "24 m", "doc": "rmp2015-zr", "status": "superseded 2026-10-17" },
+        { "value": "15 m", "doc": "ka-model-bbl-2017", "status": "model only" },
+        { "value": "15 m (fire NOC)", "doc": "rmp2015-zr-amend-2019-06", "status": "superseded 2026-10-17" },
+        { "value": "21 m", "doc": "ka-fire-force-amend-act-2023", "status": "active" },
+        { "value": "21 m", "doc": "rmp2015-zr-amend-2026-10", "status": "active" },
+        { "value": "24 m", "doc": "zr-highrise-24m-draft-2026-11", "status": "proposed" }
+      ],
+      "engine_choice": "21 m (zoning and Fire Force Act agree). If the 24 m draft is finalised, zoning and the Act will diverge again.",
+      "resolved": false
+    },
+    {
+      "id": "CF-PFAR-COL3",
+      "topic": "Premium FAR on 9-12 m roads",
+      "positions": [
+        { "value": "Table 27 column (3) 'nil' for =>9 m and <12 m (premium alone gives no extra FAR)", "doc": "rmp2015-premium-far-2026-02" },
+        { "value": "Court summary: additional FAR up to 0.6x for all sites on roads >= 9 m", "doc": "hc-ka-2026-06-15-premium-far", "note": "summary of the 0.60 column; column (3) not discussed" }
+      ],
+      "engine_choice": "Premium-only uplift: 0 on 9-12 m roads, 0.40x on >=12 m roads; with TDR up to 0.60x.",
+      "resolved": false
+    },
+    {
+      "id": "CF-PFAR-9M",
+      "topic": "Road-width eligibility for Premium FAR at exactly 9.0 m",
+      "positions": [
+        { "value": "Regulation 4: 'road width of more than 9m'", "doc": "rmp2015-zr-amend-2025-04" },
+        { "value": "Table 27 (2026): '=>9 m'", "doc": "rmp2015-premium-far-2026-02" }
+      ],
+      "engine_choice": "Table 27 (later instrument) - 9.0 m eligible for TDR-based uplift; flag at exactly 9.0 m.",
+      "resolved": false
+    },
+    {
+      "id": "CF-FIRE-ROOM",
+      "topic": "Fire control room size in setback",
+      "positions": [ { "value": "4 m x 4 m", "doc": "rmp2015-zr-amend-2019-06" }, { "value": "max 3 m x 3 m", "doc": "rmp2015-zr-amend-2026-10" } ],
+      "engine_choice": "3 x 3 m (later instrument).",
+      "resolved": true
+    },
+    {
+      "id": "CF-BBL2003-TABLES",
+      "topic": "BBMP Bye-laws 2003 Tables 4-6 (setbacks, FAR, floors) vs RMP-2015 tables",
+      "positions": [ { "doc": "bbl-2003", "value": "own setback/FAR/floor tables" }, { "doc": "rmp2015-zr", "clause": "Tables 8-16 as amended; Table 27", "value": "zoning tables" } ],
+      "engine_choice": "RMP-2015 zoning regulations (later, statutory under KTCP s.13-E; the 2003 bye-laws defer to zoning).",
+      "resolved": false,
+      "note": "No instrument found that formally repeals Tables 4-6."
+    },
+    {
+      "id": "CF-COVERAGE-4000",
+      "topic": "Coverage caps for plots up to 4000 m2",
+      "positions": [ { "doc": "rmp2015-zr", "clause": "Tables 10-16", "value": "coverage % caps" }, { "doc": "rmp2015-zr-amend-2026-01", "clause": "Note 4 after Table 9", "value": "coverage of Chapter 4 not considered for plots up to 4000 m2" } ],
+      "engine_choice": "Do not apply coverage caps up to 4000 m2; report the table value as information.",
+      "resolved": false
+    },
+    {
+      "id": "CF-FIRE-LOAD",
+      "topic": "Fire tender load on approach/open space",
+      "positions": [ { "doc": "rmp2015-zr", "clause": "9.1", "value": "18 t" }, { "doc": "ka-model-bbl-2017", "value": "45 t (model only)" } ],
+      "engine_choice": "18 t (RMP); NBC 2016 Part 4 governs detail.",
+      "resolved": false
+    },
+    {
+      "id": "CF-METRO-FAR4",
+      "topic": "Metro FAR 4 conditions",
+      "positions": [ { "doc": "rmp2015-zr", "clause": "3.16(ix)", "value": "only after completion of station, BMRCL confirmation" }, { "doc": "rmp2015-zr-amend-2009-03", "value": "substituted wording: BMRCL confirmation; completion condition not repeated" } ],
+      "engine_choice": "Show FAR 4 as conditional (needs BMRCL confirmation), never automatic.",
+      "resolved": false
+    },
+    {
+      "id": "CF-STILT-HEIGHT",
+      "topic": "Two different height bases",
+      "positions": [ { "value": "Table 8 selection: height excluding stilt <= 12 m" }, { "value": "Stilt excluded only if total height <= 15 m; small-plot exception counts height including stilt" } ],
+      "engine_choice": "Compute height_incl_stilt and height_excl_stilt separately; apply each clause to its own basis.",
+      "resolved": true
+    }
+  ]
+}

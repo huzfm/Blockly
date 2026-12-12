@@ -1,0 +1,144 @@
+{
+  "topic": "land use: what may be built in each zone",
+  "jurisdiction": "Local Planning Area of Bengaluru and Greater Bengaluru (RMP-2015 zoning regulations)",
+  "building_types": {
+    "condo": "Apartment building (multi-dwelling units) - land use category R, Table 1 item 3-4",
+    "townhouse": "Independent house / villa / plotted residential - land use category R, Table 1 items 1-2",
+    "office": "Office building - business offices are C2 (Table 2 C2 item 4); commercial and corporate offices are C3 (C3 item 1)",
+    "hotel": "Hotel / lodge - C3 item 3 'Restaurants and Hotels'"
+  },
+  "categories": {
+    "status": "active",
+    "verification": "verified-text",
+    "sources": [
+      { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "Chapter 2, Table 1", "page": 12, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "R Residential land uses 1. Plotted residential developments 2. Villas, semi detached houses 3. Apartments, Hostels, Dharmashala 4. Multi Dwelling Housing, Service Apartments." },
+      { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "Chapter 2, Table 2 (C2, C3)", "page": 13, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "C2 ... 4 Banks, ATMS, insurance and consulting and business offices ... C3 Commercial Uses 1 Commercial and corporate offices ... 3 Restaurants and Hotels ... 12 All uses of C1 & C2 are permitted. C4 ... All uses of C1, C2 & C3 are permitted" }
+    ]
+  },
+  "space_standards": {
+    "id": "blr.use.space-standards",
+    "name": "Table 7: minimum road width and plot size for some uses (all zones)",
+    "status": "active",
+    "verification": "verified-text",
+    "rows": {
+      "office": { "applies_to": "Office buildings (C3 and above)", "min_road_m": 12, "min_plot_m2": 300 },
+      "hotel": { "applies_to": "Hotels and lodges", "min_road_m": 12, "min_plot_m2": 500 }
+    },
+    "not_modelled": "Star hotels (12-15 m road, 2000-4000 m2), service apartments (18 m, 500 m2) and other rows.",
+    "sources": [
+      { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "Table 7, sl. 4 and 9", "page": 19, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "4 Office buildings (C3 and above) 12 300 ... 9 Hotels and lodges, 12 500 (Min. road width; Minimum size of plot in sq.m)" }
+    ]
+  },
+  "zones": {
+    "R-MAIN": {
+      "name": "Residential (Main)",
+      "main_use": "R (and T1 in Ring III)",
+      "status": "active-as-amended",
+      "verification": "verified-ocr (2015) + verified-text (2007, 2026)",
+      "uses": {
+        "townhouse": { "permission": "permitted" },
+        "condo": { "permission": "conditional", "min_road_m": 9.0, "rule": "blr.use.apartments-rmain", "note": "Dwelling-unit limits by ring and plot size (6 / 8 / unlimited) are not checked: a massing study does not set unit counts." },
+        "office": {
+          "permission": "by-ring",
+          "ring_I_II": "prohibited-as-main",
+          "ring_III": { "permission": "conditional", "min_plot_m2_exclusive": 1000, "min_frontage_m": 10, "min_road_m_exclusive": 18, "category": "C2 business offices as main use" },
+          "note": "Elsewhere only as an ancillary use: up to 20% of built-up area or 50 m2 (lower), on roads 12 m or wider."
+        },
+        "hotel": { "permission": "prohibited", "note": "Hotels are C3, which is not among the R-MAIN uses (ancillary uses in R-MAIN are C1/C2-type)." }
+      },
+      "sources": [
+        { "doc": "rmp2015-zr-amend-2015-03", "instrument": "No. UDD 105 MNJ 2008", "clause": "1)-3) and substituted 4.1.2 (i)-(ii)", "page": 2, "notified": "2015-03-20", "effective": "2015-03-20", "quote": "No commercial activity of whatsoever nature shall be allowed in residential main and residential mixed zones in the three rings ... if road width is less than 40 feet. ... In Ring-III ... If the plot size is more than 1000sqm having a frontage of 10m or more abutting road is more than 18m width, then ancillary uses can be used as main use." },
+        { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "4.1.2 (i)", "page": 28, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "Main Land use : R & T1 Ancillary Land use category: C2, I-2 & U3" }
+      ]
+    },
+    "R-MIX": {
+      "name": "Residential (Mixed)",
+      "main_use": "R",
+      "status": "active-as-amended",
+      "verification": "verified-ocr (2015) + verified-text (2007)",
+      "uses": {
+        "townhouse": { "permission": "permitted" },
+        "condo": { "permission": "permitted" },
+        "office": {
+          "permission": "by-ring",
+          "ring_I_II": "prohibited-as-main",
+          "ring_III": { "permission": "conditional", "min_plot_m2_exclusive": 1000, "min_frontage_m": 10, "min_road_m_exclusive": 18, "category": "C3 ancillary uses as main use" }
+        },
+        "hotel": {
+          "permission": "by-ring",
+          "ring_I_II": "prohibited-as-main",
+          "ring_III": { "permission": "conditional", "min_plot_m2_exclusive": 1000, "min_frontage_m": 10, "min_road_m_exclusive": 18, "category": "C3 ancillary uses as main use" }
+        }
+      },
+      "interpretation": "The 2015 amendment substitutes the permissible-use clause 4.2.2 (i); Table 11 (ancillary uses as main use by plot and road) is treated as superseded by it (MR-RMIX-T11).",
+      "sources": [
+        { "doc": "rmp2015-zr-amend-2015-03", "instrument": "No. UDD 105 MNJ 2008", "clause": "substituted 4.2.2", "page": 3, "notified": "2015-03-20", "effective": "2015-03-20", "quote": "Permissible Land use: In Ring-III Main land use category - R Ancillary land use category: C3, I-2, T2 and U4 Ancillary uses allowable upto 30% of the total built up area If the plot size is more than 1000sqm having a frontage of 10m or more and abutting road is more than 18m width, then ancillary uses can be used as main use." }
+      ]
+    },
+    "C-CENTRAL": {
+      "name": "Commercial (Central)",
+      "main_use": "C4; R, I-3, T3 and U4 as main use",
+      "status": "active",
+      "verification": "verified-text",
+      "uses": { "townhouse": { "permission": "permitted" }, "condo": { "permission": "permitted" }, "office": { "permission": "permitted", "space_standard": "office" }, "hotel": { "permission": "permitted", "space_standard": "hotel" } },
+      "sources": [ { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "4.3.2 (i)", "page": 31, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "Main Land use category: C4 Other land uses permissible (as main land use): R, I-3, T3 & U4" } ]
+    },
+    "C-BUSINESS": {
+      "name": "Commercial (Business)",
+      "main_use": "C3; R, I-3, T3 and U4 as main use",
+      "status": "active",
+      "verification": "verified-text",
+      "uses": {
+        "townhouse": { "permission": "permitted" },
+        "condo": { "permission": "permitted" },
+        "office": { "permission": "permitted", "space_standard": "office", "small_site_note": "Road < 12 m and plot < 240 m2: only C2 uses (business offices), so Table 7 for C3 offices does not apply there." },
+        "hotel": { "permission": "permitted", "space_standard": "hotel", "prohibited_if": { "road_below_m": 12, "plot_below_m2": 240 } }
+      },
+      "sources": [ { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "4.4.2 (i)", "page": 32, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "Main land use category: C3 Other land uses permissible (as main land use): R, I-3, T3 & U4 If the road width is less than 12.0m and plot area is less than 240sq.m then, C2, I-2, R and U4 only are allowed." } ]
+    },
+    "MUTATION-CORRIDOR": {
+      "name": "Mutation Corridor",
+      "main_use": "C4; R, I-3, T3 and U4 as main use",
+      "status": "active",
+      "verification": "verified-visual",
+      "uses": { "townhouse": { "permission": "permitted" }, "condo": { "permission": "permitted" }, "office": { "permission": "permitted", "space_standard": "office" }, "hotel": { "permission": "permitted", "space_standard": "hotel" } },
+      "eligibility": { "min_frontage_m": 12 },
+      "sources": [ { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "4.5.2 (i)-(ii)", "page": 33, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "Plots facing the corridors shall have a minimum frontage of 12m. ... Main land use category: C4 Other land uses permissible (as main land use): R, I-3, T3 & U4" } ]
+    },
+    "C-AXES": {
+      "name": "Commercial Axes",
+      "main_use": "uses and FAR of the zone the axis passes through, plus C2 (road < 15 m) or C3 (road >= 15 m) on plots above 240 m2",
+      "status": "active",
+      "verification": "verified-text",
+      "inherits_far_from": "surrounding zone (user selects; R-MAIN assumed if not chosen)",
+      "uses": {
+        "office": { "permission": "conditional", "min_plot_m2_exclusive": 240, "category": "C2 (road < 15 m) or C3 (road >= 15 m) added to the base zone's uses" },
+        "hotel": { "permission": "conditional", "min_plot_m2_exclusive": 240, "min_road_m": 15, "category": "C3 added when the road is 15 m or wider" }
+      },
+      "sources": [ { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "4.6.2 (i)-(ii)", "page": 34, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "If the plot size is more than 240 sq.m and faces a road width up to 15.0 m, C2, I-2 & T2 uses in addition to uses allowable in the respective zone are permissible If the plot size is more than 240 sq.m and faces a road width 15.0 m and above, C3, T2 and I-2 uses ... The FAR and Ground Coverage Regulations for the Commercial Axes will be same as that of the table for the surrounding zone" } ]
+    },
+    "I-GEN": {
+      "name": "Industrial (General)",
+      "main_use": "I-5; R and C4 only as ancillary uses (up to 10% of land area)",
+      "status": "active",
+      "verification": "verified-text",
+      "uses": { "townhouse": { "permission": "prohibited" }, "condo": { "permission": "prohibited" }, "office": { "permission": "prohibited" }, "hotel": { "permission": "prohibited" } },
+      "sources": [ { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "4.7.2 (i)", "page": 35, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "Main land use category: I-5 Ancillary land use category: R, C4, U2 & T3 Ancillary use allowable up to 10 % of the total land area." } ]
+    }
+  },
+  "gis_zone_codes": {
+    "note": "GIS codes (property gisCode) in public/data/blr-rmp2015-zones.geojson, traced from the BDA RMP-2015 sheets by scripts/data/digitise-rmp2015.py; the older research/gis/bylaws-india file uses the same codes (property zone_code) but its geometry is displaced, see README.",
+    "R-MAIN": "R-MAIN",
+    "R-MIX": "R-MIX",
+    "C-BIZ": "C-BUSINESS",
+    "C-AXES": "C-AXES",
+    "I-GEN": "I-GEN",
+    "I-HITECH": null,
+    "PSP": null,
+    "G-PARK": null,
+    "G-LAKE": null,
+    "T-TRANS": null,
+    "U-UTIL": null,
+    "UNCLASSIFIED": null
+  }
+}

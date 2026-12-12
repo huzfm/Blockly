@@ -1,0 +1,49 @@
+{
+  "topic": "building bye-laws: condonable deviations (post-construction regularisation, not design allowances)",
+  "jurisdiction": "Five City Corporations of Greater Bengaluru (BCCC, BNCC, BSCC, BECC, BWCC) - identical text",
+  "engine_use": "Do NOT add these tolerances to the design envelope. They describe what may be regularised at occupancy-certificate stage.",
+  "rules": [
+    {
+      "id": "blr.byelaw.table2b",
+      "name": "Table-2B: maximum condonable deviation (subject to the required fire driveway)",
+      "status": "active",
+      "verification": "verified-text (column alignment of row 1 unclear)",
+      "params": {
+        "rows": [
+          { "building": "height below 15 m, plot up to 500 m2", "total_setback_area_pct": 15, "any_one_side": "half of required setback, measured linearly; total within 15%", "coverage_far_height_text": "15 % 7.5 %", "review": "MR-BBL-2B-ROW1" },
+          { "building": "any height, plot above 500 m2", "total_setback_area_pct": 15, "any_one_side_pct_linear": 15, "coverage_pct": 15, "far_pct": 5, "height_pct": 7.5 },
+          { "building": "basement", "total_setback_area_pct": 15, "any_one_side_pct_linear": 15, "except": "side abutting road", "coverage_pct": 15 }
+        ],
+        "notes": [
+          "Compounding fee per Table-2C.",
+          "Sites not eligible for Premium FAR: FAR deviation up to 15%.",
+          "Setback deviation causing FAR excess beyond the limits must be covered by TDR/Premium FAR.",
+          "Buildings that used TDR/PFAR: FAR deviation max 5% of permissible FAR."
+        ]
+      },
+      "sources": [
+        { "doc": "bccc-bbl-amend-2026-05", "instrument": "No. BCCC/Com/PR/48/2026-27", "clause": "Bye-law 6.0(i), Table-2B and notes", "page": 3, "notified": "2026-05-14", "effective": "2026-05-14", "quote": "Maximum Condonable limits of Deviation against permissible limits [Subject to provision of minimum Fire Drive way of required width]" },
+        { "doc": "bncc-bbl-amend-2026-05", "clause": "same", "notified": "2026-05-14" },
+        { "doc": "bscc-bbl-amend-2026-05", "clause": "same", "notified": "2026-05-14" },
+        { "doc": "becc-bbl-amend-2026-05", "clause": "same", "notified": "2026-05-14" },
+        { "doc": "bwcc-bbl-amend-2026-05", "clause": "same", "notified": "2026-05-14" }
+      ],
+      "supersedes": ["draft amendments of 01.04.2026 (all five corporations)"]
+    },
+    {
+      "id": "blr.byelaw.ground-rent",
+      "name": "Ground rent (bye-laws 3.8-3.10)",
+      "status": "omitted",
+      "effective": "2026-05-14",
+      "sources": [ { "doc": "bccc-bbl-amend-2026-05", "clause": "1", "page": 1, "notified": "2026-05-14", "quote": "Bye-law 3.8- Ground Rent; Bye-law 3.9- Ground Rent for high rise buildings and Bye-law 3.10- Exemption of ground rent the entire provision shall be omitted." } ]
+    },
+    {
+      "id": "blr.byelaw.2003-height",
+      "name": "BBMP Bye-laws 2003 height clause",
+      "status": "active (subordinate to zoning regulations)",
+      "verification": "verified-text",
+      "params": { "height": "governed by FAR, coverage, setbacks and street width (tables)", "two_streets": "wider road governs", "aerodrome": "lower of bye-law height and aerodrome limits" },
+      "sources": [ { "doc": "bbl-2003", "instrument": "Order No. UDD/223/MNU/2001", "clause": "15.1-15.3", "page": 33, "notified": "2004-02-21", "effective": "2004-06-05", "quote": "The height of the building shall be governed by the limitation of the FAR, coverage, setbacks and the width of the street facing the plot as stipulated in the respective tables." } ]
+    }
+  ]
+}

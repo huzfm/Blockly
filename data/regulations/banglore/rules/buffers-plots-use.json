@@ -1,0 +1,105 @@
+{
+  "topic": "water-body buffers, plot subdivision/amalgamation, use restrictions",
+  "jurisdiction": "Bengaluru and Greater Bengaluru LPA",
+  "rules": [
+    {
+      "id": "blr.buffer.nala",
+      "name": "Storm-water drain (nala) buffers",
+      "status": "active",
+      "verification": "verified-text",
+      "params": {
+        "buffer_each_side_m": { "primary": 15.0, "secondary": 10.0, "tertiary": 5.0 },
+        "measured_from": "edge of drain/nala as per revenue records and in-situ alignment",
+        "classification": "per UDD 468 MNJ 2025(E); a single-line nala joining a secondary drain or water body directly is tertiary",
+        "applies_irrespective_of_rmp_map": true,
+        "remaining_mapped_buffer_land_use": "treated as the adjacent land use"
+      },
+      "data_gap": "No drain classification GIS obtained; drain class must be entered per site.",
+      "sources": [
+        { "doc": "rmp2015-zr-amend-2026-10", "instrument": "No. UDD 338 MNJ 2026(E)", "clause": "4(i) substituting 4.12.2 ii) (iii) and Note (a)-(e)", "page": 6, "notified": "2026-10-17", "effective": "2026-10-17", "quote": "These drains will have a buffer of 15m, 10m and 5m on either side of nala measured from the edge of the drain/nala as per revenue records and in-situ alignment." },
+        { "doc": "rmp2015-zr-amend-2025-10", "instrument": "No. UDD 468 MNJ 2025(E)", "clause": "operative", "page": null, "notified": "2025-10-15", "effective": "2025-10-15" }
+      ],
+      "supersedes": ["rmp2015-zr 4.12.2 Note (2007 valley/drain buffers)"]
+    },
+    {
+      "id": "blr.buffer.lake",
+      "name": "Lake / tank buffers (graded by tank area)",
+      "status": "active",
+      "verification": "verified-text",
+      "params": {
+        "rows": [
+          { "tank_area_acres": [0, 0.05], "buffer_m": 0 },
+          { "tank_area_acres": [0.05, 0.10], "buffer_m": 1 },
+          { "tank_area_acres": [0.10, 1], "buffer_m": 3 },
+          { "tank_area_acres": [1, 10], "buffer_m": 6 },
+          { "tank_area_acres": [10, 25], "buffer_m": 12 },
+          { "tank_area_acres": [25, 100], "buffer_m": 24 },
+          { "tank_area_acres": [100, null], "buffer_m": 30 }
+        ],
+        "band_edges": "check exact inclusive/exclusive wording in the Act before relying on boundary values (MR-LAKE-BANDS)"
+      },
+      "sources": [
+        { "doc": "ktcda-amend-act-2025", "instrument": "No. DPAL 49 SHASANA 2025 (KTCDA (Amendment) Act, 2025)", "clause": "amended s.12 buffer table", "page": 5, "notified": "2026-02-18", "effective": "2026-02-18" },
+        { "doc": "rmp2015-zr-amend-2026-10", "instrument": "No. UDD 338 MNJ 2026(E)", "clause": "4(i) (iii)(b)", "page": 6, "notified": "2026-10-17", "effective": "2026-10-17", "quote": "The lake buffer shall be as per the Karnataka Tank Conservation and Development Authority(Amendment) Act, 2025 notified vide Notification No DPAL 49 SHASANA 2025 BENGALURU Dated 18-02-2026." }
+      ],
+      "supersedes": ["RMP-2015 30 m lake buffer (and NGT 75 m order - status not researched)"]
+    },
+    {
+      "id": "blr.buffer.permitted-infrastructure",
+      "name": "Infrastructure permitted inside valley/water-body buffers",
+      "status": "active",
+      "verification": "not-extracted",
+      "sources": [ { "doc": "mp-zr-waterbody-buffer-2025-07", "instrument": "No. UDD 27 MNJ 2024(E)", "clause": "see document", "page": null, "notified": "2025-07-16", "effective": "2025-07-16" } ]
+    },
+    {
+      "id": "blr.plot.subdivision",
+      "name": "Sub-division of a building site",
+      "status": "active",
+      "verification": "verified-text",
+      "params": {
+        "site_up_to_2000_m2": { "min_plot_m2": 50, "min_frontage_m": 6.0, "road_access": "each plot; else private access min 3.5 m per 3.8" },
+        "site_2000_to_4000_m2": "same conditions if created under s.17 KTCP Act; A-eKhata sites without s.17 approval must relinquish parks/CA/roads under Chapter 6 or pay guidance value",
+        "site_above_4000_m2": "Chapter 6 subdivision regulations",
+        "front_setback_of_subdivided_road_plot": "same as the original site, not the subdivided site"
+      },
+      "sources": [
+        { "doc": "rmp2015-zr-amend-2026-10", "instrument": "No. UDD 338 MNJ 2026(E)", "clause": "5(i) inserting 6.2 i.(a)-(e); 5(iii)(a)", "page": 7, "notified": "2026-10-17", "effective": "2026-10-17", "quote": "(ii) Each sub-divided plot shall have a minimum frontage of 6.0m. ... (iv) Each sub divided plot shall have an area not less than 50 sq.m" }
+      ]
+    },
+    {
+      "id": "blr.plot.amalgamation",
+      "name": "Amalgamation",
+      "status": "active",
+      "verification": "verified-text",
+      "params": { "contiguity_required": true, "secondary_or_tertiary_nala_between_sites": "allowed, keeping the buffer; cross-drainage works permitted", "result": "one building site, one property ID" },
+      "sources": [ { "doc": "rmp2015-zr-amend-2026-10", "instrument": "No. UDD 338 MNJ 2026(E)", "clause": "5(ii) inserting 6.2 ii.(a)-(g)", "page": 8, "notified": "2026-10-17", "effective": "2026-10-17", "quote": "Two or more building sites are eligible for amalgamation if they abut each other and resulting building site shall be a contiguous building site and not otherwise." } ]
+    },
+    {
+      "id": "blr.use.apartments-rmain",
+      "name": "Apartments in Residential (Main)",
+      "status": "active",
+      "verification": "verified-text",
+      "applies_to_zones": ["R-MAIN"],
+      "params": {
+        "min_road_width_m": 9.0,
+        "ring_I_II": [ { "plot_m2": "above 200, below 360", "max_dwelling_units": 6 }, { "plot_m2": "360 and above", "max_dwelling_units": null } ],
+        "ring_III": [ { "plot_m2": "above 200, below 360", "max_dwelling_units": 6 }, { "plot_m2": "above 360, up to 750", "max_dwelling_units": 8 }, { "plot_m2": "above 750", "max_dwelling_units": null } ]
+      },
+      "gap": "Ring III plot of exactly 360 m2 is not covered by any clause (MR-APT-360).",
+      "sources": [ { "doc": "rmp2015-zr-amend-2026-01", "instrument": "No. UDD 235 MNJ 2025(E)", "clause": "3(b) substituting 4.1.2 Note (c)", "page": 6, "notified": "2026-01-05", "effective": "2026-01-05", "quote": "In Ring III: on plot size above 360 sq.m and upto 750 sq.m apartment consisting of maximum of 8 dwelling units may be permitted and in plot area above 750 sq.m apartment may be permitted. In Ring I, II & III: on plot size above 200 sq.m and below 360 sq.m apartment consisting of maximum 6 dwelling units may be permitted. Provided, in Ring I & II on plots of size 360 sq.m and above, apartment may be permitted. In all the above cases minimum road width shall be 9.0 m." } ]
+    },
+    {
+      "id": "blr.use.commercial-in-residential",
+      "name": "Commercial / ancillary uses in Residential zones",
+      "status": "active",
+      "verification": "verified-ocr",
+      "params": {
+        "road_below_12m_40ft": "no commercial use in R(M)/R(Mx)",
+        "road_12m_and_above": "ancillary use up to 20% of floor area or 50 m2, whichever is lower",
+        "ring_III_main_use": "ancillary use as main use if plot >1000 m2, frontage >=10 m, road >18 m"
+      },
+      "interpretation": "OCR of a scanned notification; thresholds expressed in feet and metres in the original. Use-permission tables (Tables 11 etc.) not modelled.",
+      "sources": [ { "doc": "rmp2015-zr-amend-2015-03", "instrument": "No. UDD 105 MNJ 2008", "clause": "operative", "page": 2, "notified": "2015-03-20", "effective": "2015-03-20" } ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "title": "Data requiring manual verification",
+  "as_of": "2026-12-12",
+  "items": [
+    {
+      "id": "MR-PARK-13",
+      "rule": "blr.parking.table23 sl.13",
+      "issue": "Multi-dwelling parking text is ambiguous ('Dwelling unit measuring more than 50 sq.m up to 150 sq.m of floor area' - per DU or per 150 m2?). Stored verbatim, no machine rule."
+    },
+    {
+      "id": "MR-PFAR-COL3",
+      "rule": "blr.premium-far.table27",
+      "issue": "Meaning of 'nil' in column (3) for 9-12 m roads vs High Court summary (CF-PFAR-COL3)."
+    },
+    {
+      "id": "MR-COVERAGE-4000",
+      "rule": "blr.coverage.not-applied-up-to-4000",
+      "issue": "Confirm with GBA/BDA that Note 4 removes coverage caps for all plots up to 4000 m2."
+    },
+    {
+      "id": "MR-STILT-15",
+      "rule": "blr.height.stilt-exclusion",
+      "issue": "'total height ... does not exceed 15m' read as including stilt."
+    },
+    {
+      "id": "MR-BASE-4000",
+      "rule": "blr.basement.envelope",
+      "issue": "Basement side/rear setback for plots above 4000 m2 after the 2026 substitution of 3.9(iii)."
+    },
+    {
+      "id": "MR-CB-9M",
+      "rule": "far-coverage zone C-BUSINESS",
+      "issue": "Road of exactly 9.0 m falls between 'Less than 9' and 'Above 9 up to 12'."
+    },
+    {
+      "id": "MR-APT-360",
+      "rule": "blr.use.apartments-rmain",
+      "issue": "Ring III plot of exactly 360 m2 not covered."
+    },
+    {
+      "id": "MR-RMAIN-COVERAGE-ROW",
+      "rule": "far-coverage zone R-MAIN",
+      "issue": "Whether coverage follows the plot-size row or the road-width row when they differ."
+    },
+    {
+      "id": "MR-LAKE-BANDS",
+      "rule": "blr.buffer.lake",
+      "issue": "Confirm inclusive/exclusive band edges in the KTCDA (Amendment) Act table."
+    },
+    {
+      "id": "MR-BBL-2B-ROW1",
+      "rule": "blr.byelaw.table2b",
+      "issue": "Row 1 shows two values (15%, 7.5%) for three columns (coverage, FAR, height); likely a merged coverage/FAR cell. Check the printed table."
+    },
+    {
+      "id": "MR-FAR-DUCTS-500",
+      "rule": "blr.far.exclusions",
+      "issue": "Treatment of ducts/shafts on plots above 500 m2 after item (ix) 'Ducts' was omitted."
+    },
+    {
+      "id": "MR-METRO",
+      "rule": "blr.tod.metro-150m-far4",
+      "issue": "2009 text is from OCR of a scan; whether the 'after completion' condition survives."
+    },
+    {
+      "id": "MR-2015-USES",
+      "rule": "blr.use.commercial-in-residential",
+      "issue": "OCR of a scanned notification; check thresholds against the printed copy."
+    },
+    {
+      "id": "MR-TTRANS",
+      "rule": "zone T-TRANS",
+      "issue": "Table 19 (2009 substitution) not extracted: OCR table unreliable."
+    },
+    {
+      "id": "MR-RINGS",
+      "rule": "blr.far.ring-redevelopment-bonus; apartments",
+      "issue": "Ring I/II/III boundaries are not available as GIS; user must select the ring."
+    },
+    {
+      "id": "MR-AIRPORT",
+      "rule": "blr.height.airport",
+      "issue": "CCZM is a PDF map; permissible top elevation must be read per site from NOCAS. HAL/Yelahanka defence aerodrome limits not obtained."
+    },
+    {
+      "id": "MR-JULY-2025",
+      "rule": "amendment chain",
+      "issue": "OpenCity lists a July 2025 'UDD 85 MNJ 2025' amendment not found in the gazette archive."
+    },
+    {
+      "id": "MR-ZONES-COVERAGE",
+      "rule": "GIS",
+      "issue": "RMP-2015 zone polygons exist only for PD 2.07–2.11, machine-traced from the BDA sheets (scripts/data/digitise-rmp2015.py) and not human-verified. Spot-check boundaries, Residential Main vs Mixed in PD 2.09, and untraced Mutation Corridors against the sheets."
+    },
+    {
+      "id": "MR-KSDBR",
+      "rule": "ka-sdbr-2023-bis",
+      "issue": "Whether Karnataka has adopted the BIS Standardized Development and Building Regulations."
+    },
+    {
+      "id": "MR-BMR-DRAFT",
+      "rule": "bmr-uniform-zr-draft-2026-03",
+      "issue": "Whether the draft uniform BMR regulations would cover the Greater Bengaluru LPA."
+    },
+    {
+      "id": "MR-RMIX-T11",
+      "rule": "land-use R-MIX",
+      "issue": "Whether Table 11 (ancillary uses as main use in R-MIX by plot size and road width) survives the 2015 substitution of clause 4.2.2 (i). Treated as superseded."
+    },
+    {
+      "id": "MR-AXES-BASE",
+      "rule": "land-use C-AXES",
+      "issue": "FAR of a Commercial Axes plot follows the surrounding zone, which the GIS layer does not record; R-MAIN is assumed unless the user selects another."
+    }
+  ]
+}

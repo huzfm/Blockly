@@ -1,0 +1,639 @@
+{
+  "generated": "2026-12-12",
+  "layers": [
+    {
+      "file": "gba-wfs/gba_boundary_gba_boundary.geojson",
+      "layer": "gba_boundary_gba_boundary",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "source": "Greater Bengaluru Authority GeoServer WFS (official)",
+      "source_url": "https://gisapps.bbmp.gov.in/geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature&outputFormat=application/json&srsName=EPSG:4326&typeName=gba_boundary_gba_boundary",
+      "licence": "Government publication; terms not stated on the service",
+      "sha256": "0b3fb7a537660304560c248a1e0ebd569582d2711f75029919084eb544049520",
+      "retrieved": "2026-12-12",
+      "note": null
+    },
+    {
+      "file": "gba-wfs/gba_boundary_gba_corporation_boundary.geojson",
+      "layer": "gba_boundary_gba_corporation_boundary",
+      "features": 5,
+      "crs": "EPSG:4326",
+      "source": "Greater Bengaluru Authority GeoServer WFS (official)",
+      "source_url": "https://gisapps.bbmp.gov.in/geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature&outputFormat=application/json&srsName=EPSG:4326&typeName=gba_boundary_gba_corporation_boundary",
+      "licence": "Government publication; terms not stated on the service",
+      "sha256": "5702fbf15884d56ac501f2112171afd3aafcc21eabb9c3d5ec6831efedb9c0a0",
+      "retrieved": "2026-12-12",
+      "note": null
+    },
+    {
+      "file": "gba-wfs/gba_boundary_gba_zone_boundary.geojson",
+      "layer": "gba_boundary_gba_zone_boundary",
+      "features": 10,
+      "crs": "EPSG:4326",
+      "source": "Greater Bengaluru Authority GeoServer WFS (official)",
+      "source_url": "https://gisapps.bbmp.gov.in/geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature&outputFormat=application/json&srsName=EPSG:4326&typeName=gba_boundary_gba_zone_boundary",
+      "licence": "Government publication; terms not stated on the service",
+      "sha256": "6094ec9f53d9596a9479e5aca79e3c35c42a72fadb35ea94c26d43399e33a17b",
+      "retrieved": "2026-12-12",
+      "note": null
+    },
+    {
+      "file": "gba-wfs/gba_boundary_ward_369_final.geojson",
+      "layer": "gba_boundary_ward_369_final",
+      "features": 369,
+      "crs": "EPSG:4326",
+      "source": "Greater Bengaluru Authority GeoServer WFS (official)",
+      "source_url": "https://gisapps.bbmp.gov.in/geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature&outputFormat=application/json&srsName=EPSG:4326&typeName=gba_boundary_ward_369_final",
+      "licence": "Government publication; terms not stated on the service",
+      "sha256": "282cbab3d2b8107b9ffa980b828928a8c6cec1c225ce2de19ce56349480a0401",
+      "retrieved": "2026-12-12",
+      "note": null
+    },
+    {
+      "file": "gba-wfs/urban-mobility_2026-08-19_kride-suburban-rail_lines.geojson",
+      "layer": "urban-mobility_2026-08-19_kride-suburban-rail_lines",
+      "features": 5,
+      "crs": "EPSG:4326",
+      "source": "Greater Bengaluru Authority GeoServer WFS (official)",
+      "source_url": "https://gisapps.bbmp.gov.in/geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature&outputFormat=application/json&srsName=EPSG:4326&typeName=urban-mobility_2026-08-19_kride-suburban-rail_lines",
+      "licence": "Government publication; terms not stated on the service",
+      "sha256": "6aaeb70ff19d91ce12f3fd9a5609a96377595c08bc55271208f56d41ff02fa85",
+      "retrieved": "2026-12-12",
+      "note": "Metro layers include planned/under-construction stations; check the 'line'/'status' attributes."
+    },
+    {
+      "file": "gba-wfs/urban-mobility_2026-08-19_kride-suburban-rail_stations.geojson",
+      "layer": "urban-mobility_2026-08-19_kride-suburban-rail_stations",
+      "features": 65,
+      "crs": "EPSG:4326",
+      "source": "Greater Bengaluru Authority GeoServer WFS (official)",
+      "source_url": "https://gisapps.bbmp.gov.in/geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature&outputFormat=application/json&srsName=EPSG:4326&typeName=urban-mobility_2026-08-19_kride-suburban-rail_stations",
+      "licence": "Government publication; terms not stated on the service",
+      "sha256": "2709047bfc9a49800876699a94bcad8b144acb87548adaea3eea553d62a15bfb",
+      "retrieved": "2026-12-12",
+      "note": "Metro layers include planned/under-construction stations; check the 'line'/'status' attributes."
+    },
+    {
+      "file": "gba-wfs/urban-mobility_2026-08-19_metro_lines.geojson",
+      "layer": "urban-mobility_2026-08-19_metro_lines",
+      "features": 9,
+      "crs": "EPSG:4326",
+      "source": "Greater Bengaluru Authority GeoServer WFS (official)",
+      "source_url": "https://gisapps.bbmp.gov.in/geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature&outputFormat=application/json&srsName=EPSG:4326&typeName=urban-mobility_2026-08-19_metro_lines",
+      "licence": "Government publication; terms not stated on the service",
+      "sha256": "5d9e921ade259b407103637a60d43985c9d68f755563baa2cfbf0632d74de765",
+      "retrieved": "2026-12-12",
+      "note": "Metro layers include planned/under-construction stations; check the 'line'/'status' attributes."
+    },
+    {
+      "file": "gba-wfs/urban-mobility_2026-08-19_metro_stations.geojson",
+      "layer": "urban-mobility_2026-08-19_metro_stations",
+      "features": 189,
+      "crs": "EPSG:4326",
+      "source": "Greater Bengaluru Authority GeoServer WFS (official)",
+      "source_url": "https://gisapps.bbmp.gov.in/geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature&outputFormat=application/json&srsName=EPSG:4326&typeName=urban-mobility_2026-08-19_metro_stations",
+      "licence": "Government publication; terms not stated on the service",
+      "sha256": "577fa25b7770e5aa53269c55483a6643b203fedc2125dda273dd8b31379bedd7",
+      "retrieved": "2026-12-12",
+      "note": "Metro layers include planned/under-construction stations; check the 'line'/'status' attributes."
+    },
+    {
+      "file": "bylaws-india/rmp2015-landuse-zones-pd210-pd211.geojson",
+      "description": "RMP 2015 Proposed Land Use zone polygons, PD 2.10 Jayanagar and 2.11 Banashankari only (1,276 polygons), machine-extracted and georeferenced from the BDA map sheets; verification 'machine_checked'",
+      "features": 1276,
+      "source": "Bylaw One (bylaws-india) release in-ka-bengaluru-south 4.0.0",
+      "source_url": "https://bylaws-india.vercel.app/data/in-ka-bengaluru-south/4.0.0/in-ka-bengaluru-south-4.0.0.zip",
+      "licence": "CC BY 4.0 - attribution required: \"Bylaw One\" (https://bylaws-india.vercel.app), licensed under CC BY 4.0",
+      "sha256": "676dd0bbf584f35e480f6618584e42799f440852585ab3e26522adba054d7f17",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "bylaws-india/derived-overlays-south.geojson",
+      "description": "Derived, approximate overlays (e.g. 30 m lake buffers around extracted lakes); note the 30 m rule is superseded by the KTCDA (Amendment) Act 2025 graded buffers",
+      "features": 34,
+      "source": "Bylaw One (bylaws-india) release in-ka-bengaluru-south 4.0.0",
+      "source_url": "https://bylaws-india.vercel.app/data/in-ka-bengaluru-south/4.0.0/in-ka-bengaluru-south-4.0.0.zip",
+      "licence": "CC BY 4.0 - attribution required: \"Bylaw One\" (https://bylaws-india.vercel.app), licensed under CC BY 4.0",
+      "sha256": "efdcb045c137270e28e7e24a9109bf4791f385ed3cca31455c5fc37dc183e0ef",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "bylaws-india/planning-districts.geojson",
+      "description": "RMP 2015 planning district outline (PD 2.10 only)",
+      "features": 1,
+      "source": "Bylaw One (bylaws-india) release in-ka-bengaluru-south 4.0.0",
+      "source_url": "https://bylaws-india.vercel.app/data/in-ka-bengaluru-south/4.0.0/in-ka-bengaluru-south-4.0.0.zip",
+      "licence": "CC BY 4.0 - attribution required: \"Bylaw One\" (https://bylaws-india.vercel.app), licensed under CC BY 4.0",
+      "sha256": "d51ba8f69b73c2383b675887ed3a69fd878508e874cd28d4c252fb78804d293d",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "bylaws-india/geo-layers-south.json",
+      "description": "Layer metadata (methods, accuracy, source URLs)",
+      "features": null,
+      "source": "Bylaw One (bylaws-india) release in-ka-bengaluru-south 4.0.0",
+      "source_url": "https://bylaws-india.vercel.app/data/in-ka-bengaluru-south/4.0.0/in-ka-bengaluru-south-4.0.0.zip",
+      "licence": "CC BY 4.0 - attribution required: \"Bylaw One\" (https://bylaws-india.vercel.app), licensed under CC BY 4.0",
+      "sha256": "0b849def00856239ff2a66a259df08ad06e17c7b944f0e1893c926ee4850b545",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "bylaws-india/bylaws-india-sources-4.0.0.json",
+      "description": "bylaws-india document registry v4.0.0 (used to locate and hash-check source PDFs)",
+      "features": null,
+      "source": "Bylaw One (bylaws-india) release in-ka-bengaluru-south 4.0.0",
+      "source_url": "https://bylaws-india.vercel.app/data/in-ka-bengaluru-south/4.0.0/in-ka-bengaluru-south-4.0.0.zip",
+      "licence": "CC BY 4.0 - attribution required: \"Bylaw One\" (https://bylaws-india.vercel.app), licensed under CC BY 4.0",
+      "sha256": "0dd958cbdae9e5c46aeb8c89d61510168852068bae582ff1f7a942c713d54bda",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PD-IndexMap.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PD-IndexMap.pdf",
+      "sha256": "a545231e0a3a6298f070951eb0ee556369fdf680d638dc5c37825ed42391d91b",
+      "bytes": 1994640,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU-Plans.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU-Plans.pdf",
+      "sha256": "a79891029ee40080868a464e323e68a7d47544cf932fc33688448c132edb5ab5",
+      "bytes": 26330089,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_101-Petta.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_101-Petta.pdf",
+      "sha256": "1eb9f0a2ea520116a6ddfd8af97243577e7a0d4fb1b4ba1c1e33c1072036fc0f",
+      "bytes": 2162759,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_102-Majestic.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_102-Majestic.pdf",
+      "sha256": "c53b6fb4266494dc2866f3495ffadc1edbbd593c23097886c8d953d88357ce79",
+      "bytes": 1997979,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_103-Gandhi_Nagar.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_103-Gandhi_Nagar.pdf",
+      "sha256": "3ffdd3d2c65e596bbfc8e4439b54361f45f4ba5a3329d393c827c417dfd8337f",
+      "bytes": 1998904,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_104-Vasant_Nagar.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_104-Vasant_Nagar.pdf",
+      "sha256": "480a9bb4a47302c6b7cd1a17e0f54aa24fe788359568b52f63c44c87374c8871",
+      "bytes": 2073985,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_105-Shivajinagar.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_105-Shivajinagar.pdf",
+      "sha256": "73f0f25d6ae9fa4d5050bd7613229a835e62867c0710425d6715763aea8cbeee",
+      "bytes": 2142418,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_106-Richmond_Town.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_106-Richmond_Town.pdf",
+      "sha256": "bdf40ec70da086a0a87f8cc163ab45d58f197f9bf84288f45cf1a0d94b054a63",
+      "bytes": 2275722,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_107-Chamrajpet.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_107-Chamrajpet.pdf",
+      "sha256": "511da237f326ee8909e4b9a26022511a51926c5500b0dc1151c3babc480457b3",
+      "bytes": 2559283,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_201-Kempapura_Agrahara.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_201-Kempapura_Agrahara.pdf",
+      "sha256": "d973bdf478837b3965a2b1e530c65e5c8c8b792e00265878d9b26e3cba2df280",
+      "bytes": 9452249,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_202-Srirampuram.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_202-Srirampuram.pdf",
+      "sha256": "264d74aa9bcce0c496b650c81062f27b4893dac631197b06559024683c67f104",
+      "bytes": 2431358,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_203-Malleshwaram.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_203-Malleshwaram.pdf",
+      "sha256": "cd53634dac9dfcb27797846d6cbef7ddc4663f77cf7cb84d64d2074a577cb745",
+      "bytes": 9908333,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_204-Benson_Town.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_204-Benson_Town.pdf",
+      "sha256": "46b499a941fc679a0d392922b191f363f0d09fa0bc14f7018b2b3b0d530fbbe9",
+      "bytes": 2220912,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_205-Baiyyappanahalli.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_205-Baiyyappanahalli.pdf",
+      "sha256": "561e52f6e0d0e650a29d683e0fe0eac16107e5b5999de49646a02f20e2055c38",
+      "bytes": 8090213,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_206-Indira_Nagar.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_206-Indira_Nagar.pdf",
+      "sha256": "6ea10ad1416f004183b65a24eddabb6d1d836012c8ddffbf198f06cb5480f6eb",
+      "bytes": 8077879,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_207-208-Unclassified-Koramangala.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_207-208-Unclassified-Koramangala.pdf",
+      "sha256": "6bac7ae4ece427b285d475453ba36961c022ccebf05d2a66fbf21e86667ecd34",
+      "bytes": 7551559,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_209-Shanti_Nagar.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_209-Shanti_Nagar.pdf",
+      "sha256": "1a279ea8c527064e7852aa4411bf1c381ec53c97f762df33d727c85fa7ad0181",
+      "bytes": 8822527,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_210-Jayanagar.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_210-Jayanagar.pdf",
+      "sha256": "9aa3cd4d1c7eea3e41cd19a4ce243618f69610bbefd582dafb94de379762b318",
+      "bytes": 8823501,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_211-Banashankari.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_211-Banashankari.pdf",
+      "sha256": "e31a3a4c9ad2ff1cb8706e52b879a0250fb46cc4105b5cbd0e21d71d3445cf5d",
+      "bytes": 9851234,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_212-Vijayanagar.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_212-Vijayanagar.pdf",
+      "sha256": "9dbd90f6b30a594369c6bd49a51ec037b42cab995ff807b14190c7a1ee651579",
+      "bytes": 9139932,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_213-Rajajinagar.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_213-Rajajinagar.pdf",
+      "sha256": "8fc71050800a75e0f389deba098309e6d8c6edf430c6f666a890ce1f3a893e44",
+      "bytes": 9932441,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_214-Peenya.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_214-Peenya.pdf",
+      "sha256": "f98b4c5ea5f0119a7b3b41337e7d132a65b30caf7ca52244925cf3cb5564339d",
+      "bytes": 8343416,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_215-Mathikere.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_215-Mathikere.pdf",
+      "sha256": "ff0a54e28749e9aa60dd41ad60f2dd3c4f3f8fbac472b11a2fdb42082f1c42f4",
+      "bytes": 8441398,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_216-Kaval_Byrasandra.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_216-Kaval_Byrasandra.pdf",
+      "sha256": "b799c712634a84ba0f1fd2e0eb3c36fe66d7508fdfa48c058827bdaa27dbc05f",
+      "bytes": 8512953,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_217-Kammanahalli.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_217-Kammanahalli.pdf",
+      "sha256": "8b8d24bb2b850f45ac4a4180fc08a182547549c7a47b1af3e85bcaa04ddda54b",
+      "bytes": 2661032,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_301-Kengeri.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_301-Kengeri.pdf",
+      "sha256": "d390a6467973febdd2f86f966ce8bd3da188b2daf10aca2217d19395af1cd67a",
+      "bytes": 18624601,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_302-Herohalli.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_302-Herohalli.pdf",
+      "sha256": "47307d263e055c14ccf4fd4722fd6c2d23d78ef430d1b92e8ac08dd2829c76bd",
+      "bytes": 9468891,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_303-Makali.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_303-Makali.pdf",
+      "sha256": "22a0e563db841a62f7f4f6b6385bb09c9d8a514edfdd557e90edd976689e5dcb",
+      "bytes": 9582163,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_304-Byatarayanapura.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_304-Byatarayanapura.pdf",
+      "sha256": "b90e98e877a641f7584d28c40cb39df0ee54eeb25b94a846f80d785953d309a1",
+      "bytes": 10653897,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_305-Bavalakere.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_305-Bavalakere.pdf",
+      "sha256": "c90446c99b1e561aae69108ffa44f7366ed1c2ef50f2c42ef5345cc290b5292d",
+      "bytes": 2671035,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_306-Hesarghatta.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_306-Hesarghatta.pdf",
+      "sha256": "90135c17d1728cc32752350ade2718a3465e1d341c53f3a5bd453b905679b82b",
+      "bytes": 7096835,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_307-Yelahanka.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_307-Yelahanka.pdf",
+      "sha256": "a7904f873214550a8581e4a676a7aec34821c00ea12790e375cdc49966b6a29c",
+      "bytes": 2685285,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_308-Bettaalasuru.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_308-Bettaalasuru.pdf",
+      "sha256": "e55b7eca664e143ba256b57c71745fcee27519b36c732341ecbc118d3620a24d",
+      "bytes": 2275693,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_309-Tanisandra.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_309-Tanisandra.pdf",
+      "sha256": "530bd78a6f921491ae2296560f29e90c118a6da36f4bef02d8d9f8ffb0320ede",
+      "bytes": 2995173,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_310-Bagaluru.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_310-Bagaluru.pdf",
+      "sha256": "3a70818791bcc5475d922a92053e7b8b3e047ab38ce9949f8d3c3eb18732a250",
+      "bytes": 7447542,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_311-Horamavu.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_311-Horamavu.pdf",
+      "sha256": "7225c7731c11fe8e8287bf8d894133d5f471cae44b80eb7dd1a070e16f03fc79",
+      "bytes": 11509921,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_312-Avalahalli.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_312-Avalahalli.pdf",
+      "sha256": "1b645f9a15fa3c1f79717ba1ea8ef129e04c5fb41c9c52ea6f0a04e05157b0fa",
+      "bytes": 2757522,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_313-K_R_Puram.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_313-K_R_Puram.pdf",
+      "sha256": "a364d9f5d44a4cfa1d6ebec26961385dc486d12cef5b113cddbf12ac9af856f1",
+      "bytes": 3622061,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_314-SadaraMangala.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_314-SadaraMangala.pdf",
+      "sha256": "626be30e9bf57872c7da46401eaac34068d01ae96df66eba9fbbeefdce16a147",
+      "bytes": 2848202,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_315-Whitefield.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_315-Whitefield.pdf",
+      "sha256": "fb5103cb39d01b37967dc738229b9bc1094c72b2de99ecb66cacc2e7cfff0f2c",
+      "bytes": 8614952,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_316-Varthur.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_316-Varthur.pdf",
+      "sha256": "360fda040233b398e34c563c816286d42af6bafe9b2106e32f819405b6d0ea10",
+      "bytes": 8296576,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_317-Dommasandra.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_317-Dommasandra.pdf",
+      "sha256": "049bcac3237810b9eb0bcaff9e90943b96118ed7e2d1b1c27359f212377000c9",
+      "bytes": 7202709,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_318-Begur.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_318-Begur.pdf",
+      "sha256": "c3fd78b5e7042cbee960a8698c9f71ca5c39a54ade4466bf093a56cf6323675f",
+      "bytes": 10249481,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_319-Electronic_City.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_319-Electronic_City.pdf",
+      "sha256": "36ad587d2239707e0744b5483409170733bf565366a408fe0f248f27cc789168",
+      "bytes": 2557595,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_320-Bannerghatta.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_320-Bannerghatta.pdf",
+      "sha256": "7b9587e6ea06c8d60c783b6c22b46d8c8dba50974e3a66db66367faea1463b6c",
+      "bytes": 14765550,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_321-Anjanapura.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_321-Anjanapura.pdf",
+      "sha256": "1f513c694ac760ce100650d22f951c0f4f75af436df4137974c481a15abd0228",
+      "bytes": 11217211,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-PLU_PD_322-Kumbalagodu.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-PLU_PD_322-Kumbalagodu.pdf",
+      "sha256": "77d781fa0202c67d3d68c512eea5c810000cc1094401a352503797a9cca5905c",
+      "bytes": 2385329,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/Bengaluru-BDA-RMP-2015-Zoning_Regulations-Amendments-20-03-2015.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/Bengaluru-BDA-RMP-2015-Zoning_Regulations-Amendments-20-03-2015.pdf",
+      "sha256": "620acf259f2cbf1911c7cc5badba27634812751b0ff41d4d4b46291cf335869b",
+      "bytes": 155049,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "rmp2015-proposed-land-use-maps/bda-zoning-regulations-rmp2015.pdf",
+      "description": "BDA RMP 2015 Proposed Land Use map sheet (PDF map, not vector GIS)",
+      "source": "OpenCity CDN (links from the archived OpenCity 'BDA Revised Master Plan 2015' dataset page)",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/DocumentCloud/bda-zoning-regulations-rmp2015.pdf",
+      "sha256": "db4d6fb94247a9f255ef4593573084b7c2bd9f0fe53478a9078ed642f65cbdfb",
+      "bytes": 339155,
+      "retrieved": "2026-12-12"
+    },
+    {
+      "file": "aai/CCZM_BANGALORE.pdf",
+      "description": "AAI Colour Coded Zoning Map, Bangalore (2015). Map PDF, not GIS; permissible top elevations per grid cell",
+      "source_url": "https://nocas2.aai.aero/nocas/AAI_Links/CCZM_BANGALORE.pdf",
+      "sha256": "cab13daebc15cad0750434298fcafea11914c84afcdc6f47b9316bf24a4e739c",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "not_obtained": [
+    {
+      "dataset": "RMP 2015 land-use zones for the whole LPA as GeoJSON/SHP/KML",
+      "status": "not found as vector data",
+      "searched": [
+        "OpenCity BDA collection (bot-check 403; archived page lists PDFs only)",
+        "GBA GeoServer WFS GetCapabilities (no land-use layer)",
+        "GitHub (only bylaws-india PD 2.10/2.11)",
+        "rmp-2015.web.app (Firebase 'Quota Exceeded', HTTP 509)"
+      ],
+      "next_step": "Georeference the 49 PLU map PDFs (bylaws-india pipeline shows the method), or pick zone manually in the app"
+    },
+    {
+      "dataset": "Road right-of-way widths",
+      "status": "not available",
+      "note": "GBA roadhistory:centerline (92,418 features) has no width attribute; RMP Table 26 building lines and 'proposed road widths' are only in PDF maps"
+    },
+    {
+      "dataset": "Property parcels",
+      "status": "available on demand, not downloaded",
+      "source_url": "https://gisapps.bbmp.gov.in/geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature&outputFormat=application/json&srsName=EPSG:4326&typeName=roadhistory:plots",
+      "note": "~1,000,000+ parcels; query by BBOX at runtime instead of bulk download"
+    },
+    {
+      "dataset": "AAI CCZM as GIS / permissible elevation grid",
+      "status": "not available as download",
+      "note": "NOCAS offers an interactive map; only the PDF sheet was downloadable"
+    },
+    {
+      "dataset": "OpenCity user-supplied PDF dc23b4ae-... (dataset 3ba2ed19-...)",
+      "status": "blocked",
+      "source_url": "https://data.opencity.in/dataset/3ba2ed19-5d9a-4c1a-999c-f48f7574684d/resource/dc23b4ae-e020-4499-b18d-8e4ed2f86a24/download/35d71c70-13b7-457d-a123-5a84987f67a6.pdf",
+      "note": "Cloudflare challenge (403); no Wayback snapshot. A sibling resource in the same dataset (c9730e70-...) was archived and is a land-use map sheet of the Bellandur/Sarjapur area"
+    },
+    {
+      "dataset": "BBMP-RevisedMasterPlan2015.pdf (OpenCity CDN)",
+      "status": "AccessDenied",
+      "source_url": "https://data-opencity.sgp1.cdn.digitaloceanspaces.com/Documents/Recent/BBMP-RevisedMasterPlan2015.pdf"
+    }
+  ]
+}

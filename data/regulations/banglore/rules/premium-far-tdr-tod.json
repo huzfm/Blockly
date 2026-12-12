@@ -1,0 +1,97 @@
+{
+  "topic": "additional-far: premium FAR, TDR/DRC, metro (TOD)",
+  "jurisdiction": "Bengaluru and Greater Bengaluru LPA",
+  "rules": [
+    {
+      "id": "blr.premium-far.table27",
+      "name": "Maximum additional FAR via Premium FAR and TDR/DRC (Chapter 11, Table 27 as substituted 2026)",
+      "status": "active",
+      "verification": "verified-text",
+      "params": {
+        "unit": "multiple of permissible (base) FAR",
+        "rows": [
+          { "road_m": { "min_inclusive": 9.0, "max_exclusive": 12.0 }, "max_additional_far_with_tdr_and_premium": 0.60, "max_additional_far_premium_only": null, "premium_only_text": "nil" },
+          { "road_m": { "min_inclusive": 12.0, "max_exclusive": null }, "max_additional_far_with_tdr_and_premium": 0.60, "max_additional_far_premium_only": 0.40 }
+        ],
+        "overall_cap": "additional FAR <= 60% of regular FAR (Note 2, retained)",
+        "competent_authority": "respective City Corporation within Greater Bengaluru; Planning Authority outside it",
+        "transferable": false,
+        "charges": "50% of guidance value of the notional additional site area, but not less than 28% of guidance value per m2 of additional built-up area (reg. 5, 2025)",
+        "setback_relaxation": "same as for DRC/TDR utilisation (reg. 17, 2025)"
+      },
+      "interpretation": "Column (3) reads 'In case premium FAR is used without using TDR, maximum additional FAR allowed out of column (2)'. 'nil' for 9-12 m roads is read as: on those roads the extra 0.60 must be obtained with TDR (premium FAR alone gives nothing). The High Court (para 42) summarised the change as 0.6 for all roads >= 9 m without discussing column (3). Flagged in manual-review.json. Regulation 4 (2025) still says 'road width of more than 9m' while the 2026 table starts at '=>9 m': see conflicts.json.",
+      "sources": [
+        { "doc": "rmp2015-premium-far-2026-02", "instrument": "No. UDD 78 MNJ 2024(E) (Notification-I)", "clause": "2 substituting Chapter 11 reg. 2 and Table 27; 3 substituting reg. 3", "page": 85, "notified": "2026-02-05", "effective": "2026-02-06",
+          "quote": "=>9 m and <12m 0.60 nil; 12m & above 0.60 0.40. Entries in column (2) and (3) are in multiples of permissible FAR. Note 1 & Note 2 shall apply" },
+        { "doc": "rmp2015-zr-amend-2025-04", "instrument": "No. UDD 78 MNJ 2024 (E) (Notification-I)", "clause": "Chapter 11 reg. 2 Notes 1-2, regs. 4, 5, 10, 17", "page": 2, "notified": "2025-04-02", "effective": "2025-02-25",
+          "quote": "Note 2: The maximum additional FAR allowed for a given building site shall not be more than 60% of the regular FAR otherwise allowed free of cost." },
+        { "doc": "hc-ka-2026-06-15-premium-far", "instrument": "WA No. 1983 of 2025", "clause": "paras 42, 164", "page": 50, "notified": "2026-06-15", "effective": "2026-06-15",
+          "quote": "The effect of the 2026 notification, in substance, is to permit the grant of additional FAR up to 0.6 times of the ordinarily permissible FAR in respect of all sites abutting roads having a minimum width of 9 metres" }
+      ],
+      "supersedes": [
+        "rmp2015-zr-amend-2025-04 Table 27 (2025): >9-12: 0.2 (all premium); >12-18: 0.4 (0.3 premium + 0.1 TDR); >18: 0.6 (0.4 premium + 0.2 TDR)",
+        "rmp2015-zr-amend-2025-02 (withdrawn w.e.f. 2025-02-25)"
+      ]
+    },
+    {
+      "id": "blr.premium-far.impact-zone",
+      "name": "Impact-zone Premium FAR, clause 3.4(vi)",
+      "status": "withdrawn",
+      "withdrawn_with_effect_from": "2021-06-16",
+      "verification": "verified-text",
+      "sources": [
+        { "doc": "rmp2015-zr-withdrawal-2026-04", "instrument": "No. UDD 193 MNJ 2026(E)", "clause": "operative paragraph", "page": 2, "notified": "2026-04-21", "effective": "2026-04-21", "quote": "the clause 3.4(vi) regarding impact zone premium FAR in the Zonal Regulations of RMP – 2015 notified vide notification under reference (3) is withdrawn with effect from 16.06.2021" }
+      ]
+    },
+    {
+      "id": "blr.tdr.chapter10",
+      "name": "RMP-2015 Chapter 10 TDR rules and Table 25",
+      "status": "withdrawn",
+      "withdrawn_with_effect_from": "2017-03-04",
+      "verification": "verified-text",
+      "replaced_by": "KTCP Act s.14-B (amended w.e.f. 10.09.2015) and Karnataka Town and Country Planning (Benefit of Development Right) Rules, 2016 (in force 04.03.2017) - NOT DOWNLOADED",
+      "sources": [
+        { "doc": "rmp2015-zr-withdrawal-2026-04", "instrument": "No. UDD 193 MNJ 2026(E)", "clause": "recitals and operative paragraph", "page": 2, "notified": "2026-04-21", "effective": "2026-04-21", "quote": "the provisions in Chapter-10 regarding Transfer of Development Rights (TDR) in the Zonal Regulations of RMP-2015 approved under reference (1) is withdrawn with effect from 04.03.2017." }
+      ]
+    },
+    {
+      "id": "blr.tdr.eligibility",
+      "name": "TDR/DRC receiving-site eligibility",
+      "status": "unresolved",
+      "verification": "not-extracted",
+      "note": "Governed by the Benefit of Development Right Rules 2016, which were not obtained. Within Table 27 the TDR share is bounded by the 0.60 x FAR total. Zone tables still say 'TDR is applicable as per rules'."
+    },
+    {
+      "id": "blr.tod.metro-150m-far4",
+      "name": "FAR 4 within 150 m of metro stations/terminals",
+      "status": "active",
+      "verification": "verified-ocr (2009) + verified-text (2007)",
+      "params": {
+        "distance_m": 150,
+        "measured_from": "outer boundary of the metro station / terminal (2009 wording); station boundary as defined by BMRCL",
+        "max_far": 4.0,
+        "applies_to": "all permissible uses, irrespective of zone table FAR",
+        "conditions": ["subject to confirmation from BMRCL", "2007 text: only after completion of the metro station"]
+      },
+      "interpretation": "The 2009 notification substitutes the wording of 3.16(ix). Whether the 2007 'after completion' condition survives is unclear: flagged. Station locations: research/gis/gba-wfs/urban-mobility_2026-08-19_metro_stations.geojson (includes planned stations).",
+      "sources": [
+        { "doc": "rmp2015-zr-amend-2009-03", "instrument": "No. UDD 93 MNJ 2008", "clause": "3.16 (ix) (substituted)", "page": 2, "notified": "2009-03-02", "effective": "2009-03-02",
+          "quote": "Areas which fall within a distance of 150m from the outer boundary of the metro station/terminals subject to confirmation from Bangalore Metro Rail Corporation Ltd., shall be eligible for a maximum FAR of 4 for all permissible uses, irrespective of the FAR applicable for the respective uses in the respective tables." },
+        { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "3.16 (ix)-(x)", "page": 26, "notified": "2007-06-22", "effective": "2007-06-22",
+          "quote": "this will be applied only after the completion of the metro stations and also the same to be confirmed by the BMRCL. ... TDR may be permitted till the completion of the Metro stations and not after that. However, FAR shall not exceed 4 in any case." }
+      ]
+    },
+    {
+      "id": "blr.tod.policy-2022",
+      "name": "Bengaluru Transit Oriented Development policy (reported Nov 2022)",
+      "status": "not-obtained",
+      "verification": "unverified",
+      "note": "Only secondary reports found (no gazette or G.O. text). Reported zones (0-400/400-800 m or 500/1000 m) and FAR uplifts are NOT used. RMP-2031 draft TOD rules are drafts and not in force."
+    },
+    {
+      "id": "blr.tod.office-parking-metro",
+      "name": "Office parking near metro corridors",
+      "see": "parking.json blr.parking.table23 row 8"
+    }
+  ]
+}

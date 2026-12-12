@@ -1,0 +1,183 @@
+{
+  "topic": "setbacks",
+  "jurisdiction": "Local Planning Area of Bengaluru and Greater Bengaluru (RMP-2015 zoning regulations)",
+  "units": { "length": "m", "area": "m2" },
+  "selection": {
+    "id": "blr.setback.table-selection",
+    "status": "active",
+    "verification": "verified-text",
+    "logic": [
+      "If plot_area > 4000: Table 8 (ii) gives min 5.0 m on all sides for buildings up to 12 m; Table 9 applies above 12 m (row 1(i)(b) also gives 5.0 m).",
+      "Else if building total height (excluding stilt) <= 12.0 m: Table 8.",
+      "Else if plot_area <= 250 and building height (including stilt) <= 15 m: Table 8.",
+      "Else: Table 9 (all-round setback by height)."
+    ],
+    "notes": [
+      "Height for Table 8 is total height EXCLUDING the stilt floor; the 250 m2 / 15 m exception counts height INCLUDING stilt.",
+      "Stilt floor may be excluded from height only if total building height does not exceed 15 m (see height.json)."
+    ],
+    "sources": [
+      { "doc": "rmp2015-zr-amend-2026-01", "instrument": "No. UDD 235 MNJ 2025(E)", "clause": "2(a) substituting 3.1 (ii), (iii)", "page": 2, "notified": "2026-01-05", "effective": "2026-01-05",
+        "quote": "ii. For all types of building with total height up to 12.0m, excluding the stilt floor, the setbacks shall be calculated as per Table 8. iii. Table 9 shall be referred to buildings which are more than 12.0 m in total height ... However, for buildings located on plots not exceeding 250 sq.m in area and with a height up to 15 m (including the stilt floor), the setbacks shall be determined as per Table 8." }
+    ],
+    "supersedes": ["rmp2015-zr 3.1 (ii)-(iii) with 11.5 m threshold (2007)", "rmp2015-zr-amend-2025-08 Table 8 heading 11.5 m -> 12 m (absorbed)"]
+  },
+  "rules": [
+    {
+      "id": "blr.setback.table8",
+      "name": "Table 8: setbacks for buildings with total height up to 12.0 m (excluding stilt floor)",
+      "status": "active",
+      "verification": "verified-visual (rendered gazette page) + text",
+      "params": {
+        "plot_area_up_to_4000": [
+          { "plot_m2": [0, 60],     "front": 0.75, "rear": null, "sides": { "mode": "any_one_side", "metres": 0.60 }, "rear_note": "'-' in table: no rear setback prescribed" },
+          { "plot_m2": [60, 150],   "front": 0.90, "rear": 0.70, "sides": { "mode": "any_one_side", "metres": 0.70 } },
+          { "plot_m2": [150, 250],  "front": 1.00, "rear": 0.80, "left": 0.80, "right": 0.80 },
+          { "plot_m2": [250, 4000], "front": { "pct_of_depth": 12 }, "rear": { "pct_of_depth": 8 }, "left": { "pct_of_width": 8 }, "right": { "pct_of_width": 8 } }
+        ],
+        "plot_area_above_4000": { "all_sides_min": 5.0 }
+      },
+      "sources": [
+        { "doc": "rmp2015-zr-amend-2026-01", "instrument": "No. UDD 235 MNJ 2025(E)", "clause": "2(b) substituting Table 8", "page": 2, "notified": "2026-01-05", "effective": "2026-01-05", "quote": "Table 8: Setbacks for buildings with total height upto 12.0 m (excluding stilt floor)" }
+      ],
+      "supersedes": ["rmp2015-zr Table 8 (2007, p.20): by site width/depth, up to 11.5 m"]
+    },
+    {
+      "id": "blr.setback.table9",
+      "name": "Table 9: all-round setbacks for buildings above 12 m total height",
+      "status": "active-as-amended",
+      "verification": "verified-text",
+      "params": {
+        "rows": [
+          { "height_m": [12, 15], "condition": "stilt floor constructed; plot above 250 and up to 4000 m2",
+            "front": { "min": 1.50, "or_table8_if_higher": true }, "rear": { "min": 1.00, "or_table8_if_higher": true }, "sides": { "min": 1.00, "or_table8_if_higher": true } },
+          { "height_m": [12, 15], "condition": "stilt floor constructed; plot above 4000 m2", "all_round": 5.0 },
+          { "height_m": [12, 15], "condition": "stilt floor not constructed", "all_round": 5.0 },
+          { "height_m": [15, 18], "all_round": 6.0 },
+          { "height_m": [18, 21], "all_round": 7.0 },
+          { "height_m": [21, 24], "all_round": 8.0 },
+          { "height_m": [24, 27], "all_round": 9.0 },
+          { "height_m": [27, 30], "all_round": 10.0 },
+          { "height_m": [30, 35], "all_round": 11.0 },
+          { "height_m": [35, 40], "all_round": 12.0 },
+          { "height_m": [40, 45], "all_round": 13.0 },
+          { "height_m": [45, 50], "all_round": 14.0 },
+          { "height_m": [50, null], "all_round": 16.0 }
+        ]
+      },
+      "interpretation": "'Above 12 up to 15' rows exist in two variants (with/without stilt). The plot-size wording of row 1(i)(a) was changed from 'up to 4,000 sq.m' (Aug 2025) to 'above 250 sq.m and up to 4000 sq.m' (Jan 2026).",
+      "sources": [
+        { "doc": "rmp2015-zr-amend-2025-08", "instrument": "No. UDD 31 MNJ 2022(E)", "clause": "3(b) substituting Table 9", "page": 2, "notified": "2025-08-01", "effective": "2025-08-01", "quote": "Table 9: All round setbacks for buildings with a total height above 12m." },
+        { "doc": "rmp2015-zr-amend-2026-01", "instrument": "No. UDD 235 MNJ 2025(E)", "clause": "2(c)", "page": 2, "notified": "2026-01-05", "effective": "2026-01-05", "quote": "In Sl.no.1(i)(a) of Table 9 the following shall be substituted: “For all types of buildings in plot area above 250 sq.m and up to 4000 sq.m”" }
+      ],
+      "supersedes": ["rmp2015-zr Table 9 (2007, p.21): 11.5 m threshold, 5.00 m for 11.5-15 m"]
+    },
+    {
+      "id": "blr.setback.measurement",
+      "name": "How setbacks are measured and assigned to sides",
+      "status": "active-as-amended",
+      "verification": "verified-text",
+      "params": {
+        "front_and_rear_reference": "depth of the site",
+        "left_and_right_reference": "width of the site",
+        "irregular_plots": "computed at the point where depth/width varies; averaging not allowed",
+        "building_line": "front setback = max(table front setback, prescribed building line)",
+        "corner_plot": "both road-facing sides are front",
+        "more_than_two_roads": "corner plot using the two wider roads",
+        "roads_front_and_rear": "both road sides are front; the other two are sides",
+        "within_site_only": "setbacks provided within the building site, excluding areas reserved for road, means of access, park, civic amenity, surface parking and other public use"
+      },
+      "sources": [
+        { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "3.1 (i), (iv), (vi)-(ix)", "page": 20, "notified": "2007-06-22", "effective": "2007-06-22",
+          "quote": "In case of corner site, both the sides facing the road shall be treated as front side ... In case of irregular plots, the setbacks are to be calculated according to the depth or the width at the point where the depths or widths are varying and average setbacks shall not be considered" },
+        { "doc": "rmp2015-zr-amend-2026-10", "instrument": "No. UDD 338 MNJ 2026(E)", "clause": "3(i) substituting 3.1 (v)", "page": 2, "notified": "2026-10-17", "effective": "2026-10-17",
+          "quote": "The setbacks shall be provided in the building site excluding areas reserved for road, means of access, park, civic amenity, surface parking and any other area reserved for public use." }
+      ]
+    },
+    {
+      "id": "blr.setback.permitted-in-setback",
+      "name": "Structures permitted inside setbacks",
+      "status": "active",
+      "verification": "verified-text",
+      "params": {
+        "permitted_without_obstructing_fire_driveway_access_light": [
+          "transformer and DG/HSD yard",
+          "waste management / organic waste converter area",
+          "oxygen / gas plant",
+          "watchman's cubicle up to 4 m2 at entry/exit",
+          "fire control room up to 3 m x 3 m (no setback from boundary)"
+        ],
+        "below_ground_after_basement_setback_reserved": ["UG sump", "STP (basement/below ground only)", "swimming pool"],
+        "open_staircase": "allowed in setback for plots up to 750 m2",
+        "setback_surface": "should not be paved with surfaces preventing percolation, as far as possible"
+      },
+      "sources": [
+        { "doc": "rmp2015-zr-amend-2026-10", "instrument": "No. UDD 338 MNJ 2026(E)", "clause": "3(ii) inserting 3.1 (x)", "page": 2, "notified": "2026-10-17", "effective": "2026-10-17", "quote": "Fire control room (maximum 3mx3m) (no setback from the boundary)." },
+        { "doc": "rmp2015-zr-amend-2026-01", "instrument": "No. UDD 235 MNJ 2025(E)", "clause": "2(d) Notes 3 and 7 after Table 9", "page": 3, "notified": "2026-01-05", "effective": "2026-01-05", "quote": "Open staircase can be allowed in setback area in plot size up to 750 sq.m." }
+      ],
+      "supersedes": ["rmp2015-zr-amend-2019-06 note after Table 9 (fire control room 4 m x 4 m) - see conflicts.json"]
+    },
+    {
+      "id": "blr.setback.projections",
+      "name": "Projections over setbacks",
+      "status": "active-as-amended",
+      "verification": "verified-ocr+verified-text",
+      "params": {
+        "weather_shade_cornice_max": "min(0.75 m, 1/3 of setback)",
+        "balcony": { "ground_floor": false, "max_projection": "min(1/3 of setback, 1.20 m at first floor, 1.75 m beyond second floor)", "max_length": "1/2 of building length on each side", "commercial_beyond_setback": false },
+        "cantilever_portico": { "max_size_m": [3.0, 4.5], "clear_from_boundary_m": 1.0, "high_rise_clear_height_m": 5.5, "high_rise_vehicle_passage_m": 6.0 }
+      },
+      "sources": [
+        { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "3.11 (i)", "page": 24, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "no cornice roof or weather shade more than 0.75 m wide or 1/3 rd of open space/setback which ever is less shall overhang" },
+        { "doc": "rmp2015-zr-amend-2019-06", "instrument": "No. UDD 255 MNJ 2018", "clause": "3(5) substituting 3.11 (iii), (iv)", "page": 7, "notified": "2019-06-19", "effective": "2019-06-20", "quote": "Open Balcony projection should not exceed 1/3rd of the setback on that side subject to a maximum of 1.20m in the first floor and maximum 1.75m beyond second floor whichever is less." },
+        { "doc": "rmp2015-zr-amend-2026-10", "instrument": "No. UDD 338 MNJ 2026(E)", "clause": "3(x) inserting 3.11 iv (d)", "page": 4, "notified": "2026-10-17", "effective": "2026-10-17", "quote": "The length of the balcony shall be limited to 1/2 of the length of building on each side." }
+      ]
+    },
+    {
+      "id": "blr.setback.multiple-buildings",
+      "name": "Distance between buildings on one site",
+      "status": "active-as-amended",
+      "verification": "verified-ocr",
+      "params": { "min_distance": "min(0.5 x height of tallest building, 16 m)", "site_setbacks_reference": "tallest building" },
+      "sources": [
+        { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "3.6", "page": 22, "notified": "2007-06-22", "effective": "2007-06-22", "quote": "the distance between the buildings shall be 1/2 the height of the tallest building" },
+        { "doc": "rmp2015-zr-amend-2019-06", "instrument": "No. UDD 255 MNJ 2018", "clause": "3(3) amending 3.6 (i)", "page": 7, "notified": "2019-06-19", "effective": "2019-06-20", "quote": "for the words \"tallest building\", the words ... 'tallest building or minimum 16 meters (whichever is lower)', shall be substituted" }
+      ]
+    },
+    {
+      "id": "blr.setback.road-widening-relaxation",
+      "name": "Setback relaxation when land is relinquished for road widening",
+      "status": "active",
+      "verification": "verified-text",
+      "params": {
+        "plot_up_to_1000": "up to 25% of required setback",
+        "plot_above_1000": "relaxation % = relinquished_area / plot_area x 100, max 25% (applies to setback and coverage)",
+        "one_or_two_sides_only": "relaxation % = 2 x relinquished_area / plot_area x 100, max 25%",
+        "precondition": "clear fire driveway of min 6 m (buildings >= 15 m) and 8 m (>= 30 m) remains",
+        "building_line": "no relaxation towards road beyond a prescribed building line",
+        "worked_example": { "plot_m2": 4000, "relinquished_m2": 800, "height_m": 27, "required_setback_m": 9.0, "relaxed_setback_m": 7.2 }
+      },
+      "sources": [
+        { "doc": "rmp2015-zr-amend-2026-10", "instrument": "No. UDD 338 MNJ 2026(E)", "clause": "3(xii) 3.16 (xvi)(a)-(e)", "page": 5, "notified": "2026-10-17", "effective": "2026-10-17", "quote": "relaxation in setback and coverage shall be proportionate to the area of building site surrendered ... subject to a maximum of twenty five percent of the required setback" }
+      ]
+    },
+    {
+      "id": "blr.setback.commercial-central-relief",
+      "name": "Commercial (Central) setback relief",
+      "status": "active",
+      "verification": "verified-text",
+      "see": "far-coverage.json zone C-CENTRAL"
+    },
+    {
+      "id": "blr.setback.building-lines",
+      "name": "Prescribed building lines on named roads (Table 26)",
+      "status": "active",
+      "verification": "not-extracted",
+      "note": "Table 26 (RMP 2015, p.58) lists building lines for specific roads; not extracted. Front setback = max(Table 8/9 value, building line).",
+      "sources": [ { "doc": "rmp2015-zr", "instrument": "G.O. No. UDD 540 BEM AA SE 2004", "clause": "Table 26", "page": 58, "notified": "2007-06-22", "effective": "2007-06-22" } ]
+    }
+  ],
+  "omitted_or_superseded": [
+    { "rule": "Note 5 after Table 9 (TDR/Premium FAR on plots up to 250 m2 abutting roads >= 9 m)", "inserted_by": "rmp2015-zr-amend-2026-01", "omitted_by": "rmp2015-zr-amend-2026-10 clause 3(iii)(b)", "status": "omitted w.e.f. 2026-10-17" }
+  ]
+}
